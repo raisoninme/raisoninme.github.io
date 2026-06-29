@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ruicen Xiang — Engineer &amp; Founder</title>
+<meta name="description" content="Ruicen Xiang — engineer and solo founder building proactive AI products. Currently building InspireLog." />
+<meta name="author" content="Ruicen Xiang" />
+<meta name="theme-color" content="#15140f" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Ruicen Xiang — Engineer &amp; Founder" />
+<meta property="og:description" content="Engineer and solo founder building proactive AI products. Currently building InspireLog, an AI companion that reaches out first." />
+<meta property="og:url" content="https://raisoninme.github.io" />
+<meta property="og:site_name" content="Ruicen Xiang" />
+<meta property="og:image" content="https://raisoninme.github.io/og.png" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Ruicen Xiang — Engineer &amp; Founder" />
+<meta name="twitter:description" content="Engineer and solo founder building proactive AI products. Currently building InspireLog." />
+<meta name="twitter:image" content="https://raisoninme.github.io/og.png" />
+
+<!-- Favicon: RX monogram -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23db4b1e'/%3E%3Ctext x='51' y='53' font-family='monospace' font-size='42' font-weight='700' fill='%23fff' text-anchor='middle' dominant-baseline='central'%3ERX%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --paper:#f6f4ef;
+    --paper-2:#efece4;
+    --ink:#1a1813;
+    --ink-2:#5f5a4f;
+    --ink-3:#8b857a;
+    --line:rgba(26,24,19,.13);
+    --line-2:rgba(26,24,19,.07);
+    --accent:#db4b1e;
+    --accent-ink:#b83d14;
+    --night:#15140f;
+    --night-2:#1f1d16;
+    --night-line:rgba(246,244,239,.13);
+    --paper-on-night:#edeae0;
+    --sans:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
+    --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+    --display:'Space Grotesk',var(--sans);
+    --maxw:1120px;
+    --pad:clamp(20px,5vw,72px);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--accent);color:#fff}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+  .mono{font-family:var(--mono)}
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--ink-3);
+    font-weight:500;
+  }
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--paper) 86%, transparent);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line-2);
+  }
+  .nav-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    height:64px;
+  }
+  .brand{display:flex;align-items:center;gap:11px;font-family:var(--display);font-weight:700;letter-spacing:-.01em}
+  .monogram{
+    width:34px;height:34px;border-radius:9px;
+    background:var(--ink);color:var(--paper);
+    display:grid;place-items:center;
+    font-family:var(--mono);font-weight:600;font-size:14px;letter-spacing:.02em;
+  }
+  .nav-links{display:flex;align-items:center;gap:4px}
+  .nav-links a{
+    font-family:var(--mono);font-size:13px;color:var(--ink-2);
+    padding:8px 11px;border-radius:8px;transition:color .18s,background .18s;
+  }
+  .nav-links a:hover{color:var(--ink);background:var(--paper-2)}
+  .nav-links a.nav-cta{
+    font-family:var(--mono);font-size:13px;font-weight:600;
+    color:#fff;background:var(--accent);
+    padding:8px 15px;border-radius:8px;margin-left:6px;
+    transition:background .18s,transform .18s,color .18s;
+  }
+  .nav-links a.nav-cta:hover{background:var(--accent-ink);color:#fff;transform:translateY(-1px)}
+  .menu-btn{
+    display:none;width:42px;height:42px;border:1px solid var(--line);
+    background:transparent;border-radius:9px;cursor:pointer;
+    align-items:center;justify-content:center;color:var(--ink);
+  }
+  .menu-btn span{display:block;width:18px;height:2px;background:currentColor;position:relative}
+  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor}
+  .menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+
+  /* ---------- SECTION SCAFFOLD ---------- */
+  section{padding:clamp(64px,9vw,128px) 0;position:relative}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:clamp(34px,5vw,58px)}
+  .sec-num{font-family:var(--mono);font-size:13px;color:var(--accent);font-weight:500}
+  .sec-title{font-family:var(--display);font-weight:600;font-size:clamp(1.45rem,3.4vw,2.1rem);letter-spacing:-.02em;line-height:1.05}
+  .rule{height:1px;background:var(--line);border:0;flex:1;align-self:center;margin-left:6px}
+
+  /* ---------- HERO ---------- */
+  .hero{padding-top:clamp(54px,8vw,96px);padding-bottom:clamp(54px,8vw,104px)}
+  .status{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:var(--mono);font-size:12.5px;color:var(--ink-2);
+    border:1px solid var(--line);border-radius:100px;
+    padding:7px 14px 7px 13px;margin-bottom:30px;background:var(--paper-2);
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);position:relative}
+  .dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;background:var(--accent);opacity:.32;animation:pulse 2.4s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(.6);opacity:.5}80%,100%{transform:scale(2.4);opacity:0}}
+  h1.hero-title{
+    font-family:var(--display);font-weight:600;
+    font-size:clamp(2.6rem,7.4vw,5.4rem);
+    line-height:1.02;letter-spacing:-.035em;
+    max-width:16ch;text-wrap:balance;margin-bottom:26px;
+  }
+  h1 .accent{color:var(--accent)}
+  .hero-sub{font-size:clamp(1.05rem,2vw,1.35rem);color:var(--ink-2);max-width:50ch;line-height:1.5;text-wrap:pretty}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:var(--mono);font-size:14px;font-weight:500;
+    padding:13px 22px;border-radius:11px;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s,background .18s,border-color .18s,color .18s;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent-ink);transform:translateY(-2px)}
+  .btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px)}
+  .btn svg{width:15px;height:15px}
+
+  .verb-box{display:inline-block;text-align:left;white-space:nowrap}
+  .verb{transition:opacity .26s ease}
+  .verb.swap{opacity:0}
+  .caret{display:inline-block;width:.5ch;height:.82em;margin-left:.06em;transform:translateY(.06em);background:var(--accent);animation:blink 1.05s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+
+  .hero-tags{
+    list-style:none;margin-top:clamp(40px,6vw,76px);
+    display:flex;flex-wrap:wrap;align-items:center;gap:9px 0;
+    font-family:var(--mono);font-size:13.5px;color:var(--ink-2);
+  }
+  .hero-tags li{display:flex;align-items:center}
+  .hero-tags li:not(:last-child)::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.55;margin:0 clamp(12px,2.4vw,20px)}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1.55fr;gap:clamp(28px,5vw,72px)}
+  .about-lead{font-family:var(--display);font-weight:500;font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--ink-2);line-height:1.5}
+  .about-body p{margin-bottom:20px;color:var(--ink);font-size:1.06rem;max-width:62ch}
+  .about-body p:last-child{margin-bottom:0}
+  .edu{margin-top:30px;border-top:1px solid var(--line);padding-top:24px;display:grid;gap:16px}
+  .edu-row{display:flex;justify-content:space-between;gap:18px;align-items:baseline}
+  .edu-row .deg{font-weight:500}
+  .edu-row .school{color:var(--ink-2);font-size:.96rem}
+  .edu-row .yr{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);white-space:nowrap}
+
+  /* ---------- NOW (dark feature) ---------- */
+  .now{background:var(--night);color:var(--paper-on-night);border-radius:0}
+  .now .sec-title,.now .about-lead{color:var(--paper-on-night)}
+  .now .rule{background:var(--night-line)}
+  .now-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,64px);align-items:start}
+  .now-name{font-family:var(--display);font-weight:600;font-size:clamp(2rem,4.6vw,3.1rem);letter-spacing:-.03em;line-height:1.04;margin-bottom:8px}
+  .now-name .tag{font-family:var(--mono);font-size:12px;font-weight:500;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 50%,transparent);border-radius:100px;padding:5px 12px;vertical-align:middle;margin-left:14px;letter-spacing:.04em;white-space:nowrap}
+  .now-desc{color:#c8c4b8;font-size:1.08rem;line-height:1.6;max-width:46ch;margin-top:18px}
+  .now-desc strong{color:var(--paper-on-night);font-weight:600}
+  .stack{display:grid;gap:1px;background:var(--night-line);border:1px solid var(--night-line);border-radius:14px;overflow:hidden}
+  .stack-row{background:var(--night);padding:16px 20px;display:flex;flex-direction:column;gap:4px;transition:background .2s}
+  .stack-row:hover{background:var(--night-2)}
+  .stack-row .role{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+  .stack-row .tech{font-family:var(--display);font-weight:500;font-size:1.02rem;color:var(--paper-on-night)}
+
+  /* ---------- EXPERIENCE ---------- */
+  .xp{display:grid;gap:0}
+  .job{
+    display:grid;grid-template-columns:200px 1fr;gap:clamp(20px,4vw,56px);
+    padding:clamp(28px,4vw,40px) 0;border-top:1px solid var(--line);
+  }
+  .job:last-child{border-bottom:1px solid var(--line)}
+  .job-aside .dates{font-family:var(--mono);font-size:12.5px;color:var(--ink-2);font-weight:500}
+  .job-aside .loc{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-top:6px}
+  .job-role{font-family:var(--display);font-weight:600;font-size:clamp(1.2rem,2.2vw,1.5rem);letter-spacing:-.02em;line-height:1.15}
+  .job-co{color:var(--accent);font-weight:600}
+  a.job-co{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .18s,color .18s}
+  a.job-co:hover{text-decoration-color:currentColor;color:var(--accent-ink)}
+  .job ul{list-style:none;margin-top:16px;display:grid;gap:11px}
+  .job li{position:relative;padding-left:22px;color:var(--ink);max-width:70ch;font-size:1.02rem}
+  .job li::before{content:"";position:absolute;left:2px;top:11px;width:7px;height:7px;border:1.5px solid var(--accent);border-radius:2px;transform:rotate(45deg)}
+
+  /* ---------- PROJECTS ---------- */
+  .proj-card{
+    border:1px solid var(--line);border-radius:16px;background:var(--paper-2);
+    padding:clamp(26px,4vw,40px);max-width:760px;
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .proj-card:hover{transform:translateY(-3px);box-shadow:0 16px 40px -24px rgba(26,24,19,.4);border-color:var(--ink)}
+  .proj-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+  .proj-name{font-family:var(--display);font-weight:600;font-size:clamp(1.3rem,2.4vw,1.7rem);letter-spacing:-.02em}
+  .proj-yr{font-family:var(--mono);font-size:13px;color:var(--ink-3)}
+  .proj-tech{font-family:var(--mono);font-size:12.5px;color:var(--accent);margin-top:8px}
+  .proj-desc{color:var(--ink-2);margin-top:16px;max-width:60ch;line-height:1.55}
+
+  /* ---------- SKILLS ---------- */
+  .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .skill-cell{background:var(--paper);padding:clamp(22px,3vw,30px)}
+  .skill-cell .cat{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-family:var(--mono);font-size:13px;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 11px;background:var(--paper-2);transition:border-color .18s,color .18s}
+  .chip:hover{border-color:var(--accent);color:var(--accent-ink)}
+
+  /* ---------- COMMUNITY ---------- */
+  .comm{display:grid;grid-template-columns:200px 1fr;gap:clamp(20px,4vw,56px);align-items:start}
+  .comm-role{font-family:var(--display);font-weight:600;font-size:clamp(1.15rem,2vw,1.4rem);letter-spacing:-.02em}
+  .comm-org{color:var(--accent);font-weight:600}
+  .comm p{color:var(--ink);max-width:62ch;margin-top:12px;font-size:1.04rem}
+
+  /* ---------- CONTACT ---------- */
+  .contact{padding-bottom:clamp(40px,6vw,72px)}
+  .contact-title{font-family:var(--display);font-weight:600;font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.035em;line-height:1.02;max-width:14ch;text-wrap:balance}
+  .contact-title .accent{color:var(--accent)}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .contact-info{margin-top:46px;display:grid;grid-template-columns:repeat(3,auto);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;width:fit-content;max-width:100%}
+  .contact-info div{background:var(--paper);padding:18px 26px}
+  .contact-info .k{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
+  .contact-info .v{font-family:var(--mono);font-size:14px}
+  .contact-info a:hover{color:var(--accent-ink)}
+
+  /* ---------- FOOTER ---------- */
+  footer{border-top:1px solid var(--line);padding:38px 0 46px}
+  .foot-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .foot-note{font-family:var(--mono);font-size:12.5px;color:var(--ink-2)}
+  .foot-meta{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+
+  /* ---------- REVEAL ---------- */
+  .js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .js .reveal.in{opacity:1;transform:none}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:860px){
+    .about-grid,.now-grid{grid-template-columns:1fr}
+    .job,.comm{grid-template-columns:1fr;gap:14px}
+    .job-aside{display:flex;gap:18px;align-items:baseline}
+    .job-aside .loc{margin-top:0}
+    .skills-grid{grid-template-columns:1fr}
+    .contact-info{grid-template-columns:1fr;width:100%}
+  }
+  @media (max-width:680px){
+    .nav-links{
+      position:absolute;top:64px;left:0;right:0;
+      flex-direction:column;align-items:stretch;gap:2px;
+      background:var(--paper);border-bottom:1px solid var(--line);
+      padding:10px var(--pad) 18px;display:none;
+    }
+    .nav-links a{padding:12px 6px;font-size:15px}
+    header.nav[data-open="true"] .nav-links{display:flex}
+    .nav-cta{display:none}
+    .menu-btn{display:flex}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .js .reveal{opacity:1;transform:none;transition:none}
+    .dot::after{animation:none}
+    .caret{animation:none}
+    *{transition-duration:.01ms!important}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Ruicen Xiang — home">
+      <span class="monogram" aria-hidden="true">RX</span>
+      <span>Ruicen Xiang</span>
+    </a>
+    <nav class="nav-links" id="navlinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#now">Now</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#community">Community</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Intro">
+    <div class="wrap">
+      <span class="status reveal"><span class="dot" aria-hidden="true"></span> Currently building InspireLog — TestFlight beta</span>
+      <h1 class="hero-title reveal">I <span class="verb-box"><span class="verb accent" id="verb">build</span><span class="caret" aria-hidden="true"></span></span> <span class="accent">proactive AI</span> products — solo, end to end.</h1>
+      <p class="hero-sub reveal">Engineer and founder in San Jose, CA. Currently building InspireLog, an AI companion that reaches out first.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#experience">View work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="mailto:raisoninme@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://github.com/raisoninme" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+          GitHub
+        </a>
+      </div>
+      <ul class="hero-tags reveal" aria-label="Quick facts">
+        <li>San Jose, CA</li>
+        <li>Solo founder, InspireLog</li>
+        <li>Ex-ByteDance · UCLA</li>
+        <li>Cat rescuer off-hours</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title" id="about-t">About</h2>
+        <hr class="rule" />
+      </div>
+      <div class="about-grid">
+        <p class="about-lead reveal">A software engineer turned founder — happiest owning the whole thing, from scope to ship.</p>
+        <div class="about-body">
+          <p class="reveal">I'm a software engineer turned founder. I studied Software Engineering at UESTC and earned an M.S. in Electrical &amp; Computer Engineering at UCLA. I started out deep in embedded systems and hardware, co-founded a smart-pet-device startup, and — as the AI wave hit — shifted to building AI software products on my own, from backend infrastructure to shipped iOS apps.</p>
+          <p class="reveal">I like owning the whole thing: scoping it, building it, shipping it, and talking honestly about what I'd do differently.</p>
+          <div class="edu reveal">
+            <div class="edu-row">
+              <div><div class="deg">M.S., Electrical &amp; Computer Engineering</div><div class="school">UCLA</div></div>
+              <div class="yr">2023–2024</div>
+            </div>
+            <div class="edu-row">
+              <div><div class="deg">B.Eng., Software Engineering</div><div class="school">UESTC</div></div>
+              <div class="yr">2019–2023</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOW -->
+  <section id="now" class="now" aria-labelledby="now-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title" id="now-t">Now — what I'm building</h2>
+        <hr class="rule" />
+      </div>
+      <div class="now-grid">
+        <div>
+          <div class="now-name reveal">InspireLog<span class="tag">TestFlight beta</span></div>
+          <p class="now-desc reveal">A <strong>proactive AI companion</strong> iOS app. One-person company — I own product, engineering, and infrastructure end to end. The idea: an AI that <strong>initiates conversation</strong> instead of waiting to be prompted.</p>
+        </div>
+        <div class="stack reveal" aria-label="What I own">
+          <div class="stack-row"><span class="role">Product</span><span class="tech">Concept, design &amp; iOS app</span></div>
+          <div class="stack-row"><span class="role">Engineering</span><span class="tech">Full-stack, app to backend</span></div>
+          <div class="stack-row"><span class="role">Infrastructure</span><span class="tech">Serverless cloud backend</span></div>
+          <div class="stack-row"><span class="role">Stage</span><span class="tech">Live in TestFlight beta</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" aria-labelledby="exp-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title" id="exp-t">Experience</h2>
+        <hr class="rule" />
+      </div>
+      <div class="xp">
+
+        <article class="job reveal">
+          <div class="job-aside">
+            <div class="dates">Mar 2026 — Present</div>
+            <div class="loc">San Jose, CA</div>
+          </div>
+          <div>
+            <h3 class="job-role">Founder &amp; Sole Developer · <a class="job-co" href="https://inspirelog.io" target="_blank" rel="noopener">InspireLog Inc.</a></h3>
+            <ul>
+              <li>Solo-built and shipped a proactive AI companion iOS app to TestFlight, owning product, full-stack engineering, and infrastructure end to end.</li>
+              <li>Designed and built a serverless backend with LLM-powered real-time conversation — an AI that reaches out first instead of waiting to be prompted.</li>
+              <li>Built the supporting platform from scratch: authentication, voice (text-to-speech), push notifications, and internal cost &amp; usage monitoring.</li>
+              <li>Set up automated testing and observability, and shipped the product landing page.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-aside">
+            <div class="dates">Jan 2025 — Present</div>
+            <div class="loc">San Francisco, CA</div>
+          </div>
+          <div>
+            <h3 class="job-role">Co-founder · <a class="job-co" href="https://aiwanpet.com" target="_blank" rel="noopener">AIWAN Living (formerly Meowly)</a></h3>
+            <ul>
+              <li>Co-founded a 2-person smart-pet-hardware startup; admitted to the Founders Inc accelerator in San Francisco.</li>
+              <li>Led embedded and product development from concept through prototyping; drove a pivot from a smart wet-food feeder to an AI smart pet door based on market feedback.</li>
+              <li>Wore every hat — hardware, firmware, product, and go-to-market — in a tiny, resource-constrained team.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-aside">
+            <div class="dates">Mar 2022 — Jul 2022</div>
+            <div class="loc">Shanghai, China</div>
+          </div>
+          <div>
+            <h3 class="job-role">Embedded Software Engineer Intern · <span class="job-co">ByteDance</span></h3>
+            <ul>
+              <li>Built voice-input features for LetsChat, ByteDance's WhatsApp-style social app for African markets that reached 5M+ downloads.</li>
+              <li>Fixed bugs and instrumented analytics event tracking across the RTOS-based embedded client.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" aria-labelledby="proj-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title" id="proj-t">Projects</h2>
+        <hr class="rule" />
+      </div>
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div>
+            <div class="proj-name">Enterprise Information System</div>
+            <div class="proj-tech">Vue · JavaScript</div>
+          </div>
+          <div class="proj-yr">2021</div>
+        </div>
+        <p class="proj-desc">Built the front end of a warehouse management system for a supply-chain company in China, owning the UI and front-end business logic. The system was adopted into production use by the client company.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" aria-labelledby="skills-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">05</span>
+        <h2 class="sec-title" id="skills-t">Skills</h2>
+        <hr class="rule" />
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-cell">
+          <div class="cat">Languages</div>
+          <div class="chips">
+            <span class="chip">C / C++</span><span class="chip">Python</span><span class="chip">TypeScript / JavaScript</span><span class="chip">SQL</span>
+          </div>
+        </div>
+        <div class="skill-cell">
+          <div class="cat">AI / LLM</div>
+          <div class="chips">
+            <span class="chip">Anthropic Claude SDK</span><span class="chip">Gemini</span><span class="chip">Prompt engineering</span><span class="chip">Agent &amp; conversation design</span>
+          </div>
+        </div>
+        <div class="skill-cell">
+          <div class="cat">Web &amp; Backend</div>
+          <div class="chips">
+            <span class="chip">Vue</span><span class="chip">React</span><span class="chip">Hono</span><span class="chip">Node.js / Express</span><span class="chip">Tailwind CSS</span><span class="chip">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-cell">
+          <div class="cat">Infrastructure &amp; Tools</div>
+          <div class="chips">
+            <span class="chip">Cloudflare Workers</span><span class="chip">Neon Postgres</span><span class="chip">Wrangler</span><span class="chip">Vitest</span><span class="chip">Git</span><span class="chip">APNs</span><span class="chip">RTOS / embedded (MCU)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community" aria-labelledby="comm-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">06</span>
+        <h2 class="sec-title" id="comm-t">Community</h2>
+        <hr class="rule" />
+      </div>
+      <div class="comm reveal">
+        <div class="job-aside">
+          <div class="dates">Apr 2026 — Present</div>
+          <div class="loc">Los Angeles</div>
+        </div>
+        <div>
+          <h3 class="comm-role">Volunteer · <span class="comm-org">Animal World Foundation</span></h3>
+          <p>Support a stray-cat rescuer with day-to-day rescue, care, and rehoming. Earlier: volunteer canvassing and community outreach in China.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" aria-labelledby="contact-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">07</span>
+        <h2 class="sec-title" id="contact-t">Contact</h2>
+        <hr class="rule" />
+      </div>
+      <h2 class="contact-title reveal">Let's build <span class="accent">something.</span></h2>
+      <div class="contact-actions reveal">
+        <a class="btn btn-primary" href="mailto:raisoninme@gmail.com">Email me
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/raisoninme" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="contact-info reveal">
+        <div><div class="k">Email</div><div class="v"><a href="mailto:raisoninme@gmail.com">raisoninme@gmail.com</a></div></div>
+        <div><div class="k">GitHub</div><div class="v"><a href="https://github.com/raisoninme" target="_blank" rel="noopener">github.com/raisoninme</a></div></div>
+        <div><div class="k">Location</div><div class="v">San Jose, CA</div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <div class="foot-note">Solo founder. Ships things, then talks honestly about what I'd do differently.</div>
+    <div class="foot-meta">© 2026 Ruicen Xiang · UCLA M.S. ECE · UESTC B.Eng.</div>
+  </div>
+</footer>
+
+<script>
+  // Rotating verb in the headline
+  (function(){
+    var el = document.getElementById('verb');
+    if(!el) return;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce) return;
+    var words = ['build','ship','break','refine'];
+    // Size the box to the widest word so it never reflows and leaves no extra gap.
+    var box = el.parentNode;
+    var orig = el.textContent, max = 0;
+    words.forEach(function(w){ el.textContent = w; if(el.offsetWidth > max) max = el.offsetWidth; });
+    el.textContent = orig;
+    box.style.minWidth = Math.ceil(max) + 'px';
+    var i = 0;
+    setInterval(function(){
+      el.classList.add('swap');
+      setTimeout(function(){
+        i = (i + 1) % words.length;
+        el.textContent = words[i];
+        el.classList.remove('swap');
+      }, 260);
+    }, 2100);
+  })();
+
+  document.documentElement.classList.add('js');
+
+  // Mobile menu
+  (function(){
+    var nav = document.getElementById('nav');
+    var btn = document.getElementById('menuBtn');
+    var links = document.getElementById('navlinks');
+    function close(){ nav.removeAttribute('data-open'); btn.setAttribute('aria-expanded','false'); }
+    btn.addEventListener('click', function(){
+      var open = nav.getAttribute('data-open') === 'true';
+      if(open){ close(); } else { nav.setAttribute('data-open','true'); btn.setAttribute('aria-expanded','true'); }
+    });
+    links.addEventListener('click', function(e){ if(e.target.tagName === 'A') close(); });
+  })();
+
+  // Reveal on scroll (never permanently hide content)
+  (function(){
+    var els = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+    function showAll(){ els.forEach(function(el){ el.classList.add('in'); }); }
+
+    if(!('IntersectionObserver' in window)){ showAll(); return; }
+
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+
+    els.forEach(function(el, i){
+      el.style.transitionDelay = (Math.min(i % 5, 4) * 55) + 'ms';
+      // Anything already on screen reveals immediately, no waiting on IO.
+      if(el.getBoundingClientRect().top < window.innerHeight){ el.classList.add('in'); }
+      else { io.observe(el); }
+    });
+
+    // Failsafe: if IO is delayed/blocked, guarantee everything is visible.
+    window.addEventListener('load', function(){ setTimeout(showAll, 1400); });
+  })();
+</script>
+
+</body>
+</html>
