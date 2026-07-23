@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Ruicen Xiang — Reliable Product Systems</title>
+  <title id="title">Raison (Ruicen) Xiang — Reliable Product Systems</title>
   <desc id="desc">Portfolio social card with an engineering trace from constraints to verified operation.</desc>
   <rect width="1200" height="630" fill="#edf2f4"/>
   <g opacity=".48" stroke="#b8c8cf" stroke-width="1">
@@ -8,7 +8,8 @@
   </g>
   <rect x="64" y="54" width="46" height="46" rx="12" fill="#0b2632"/>
   <text x="87" y="83" text-anchor="middle" fill="#fff" font-family="Courier New, monospace" font-size="13" font-weight="700">RX</text>
-  <text x="126" y="84" fill="#102832" font-family="Arial, sans-serif" font-size="22" font-weight="700">Ruicen Xiang</text>
+  <text x="126" y="78" fill="#102832" font-family="Arial, sans-serif" font-size="22" font-weight="700">Raison Xiang</text>
+  <text x="126" y="98" fill="#6e8087" font-family="Arial, sans-serif" font-size="13">(Ruicen Xiang)</text>
 
   <text x="64" y="178" fill="#2056d9" font-family="Courier New, monospace" font-size="15" font-weight="700" letter-spacing="2">SOFTWARE ENGINEER</text>
   <text x="64" y="250" fill="#102832" font-family="Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-3">Reliable software</text>
