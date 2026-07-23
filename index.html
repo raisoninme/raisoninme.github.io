@@ -799,6 +799,58 @@
       line-height: 1.35;
     }
 
+    .compact-case .case-top {
+      padding: clamp(28px, 4.5vw, 52px);
+    }
+
+    .compact-case .case-title {
+      font-size: clamp(2.2rem, 4.5vw, 4rem);
+    }
+
+    .compact-flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1px;
+      padding: 1px;
+      background: var(--line);
+      list-style: none;
+    }
+
+    .compact-flow li {
+      position: relative;
+      min-height: 76px;
+      padding: 20px 23px;
+      background: #f1f6f8;
+      color: var(--ink);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .compact-flow li:not(:last-child)::after {
+      position: absolute;
+      z-index: 1;
+      top: 50%;
+      right: -7px;
+      color: var(--blue);
+      content: "→";
+      transform: translateY(-50%);
+    }
+
+    .compact-case .case-proof {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .compact-case .proof-cell {
+      min-height: 132px;
+      padding: 22px 25px;
+    }
+
+    .compact-case .proof-value {
+      font-size: clamp(1.5rem, 2.7vw, 2.15rem);
+    }
+
     /* Work */
     .work-grid {
       display: grid;
@@ -1328,6 +1380,10 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
+      .compact-case .case-proof {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
       .proof-cell:nth-child(3) {
         border-left: 0;
         border-top: 1px solid var(--line);
@@ -1335,6 +1391,11 @@
 
       .proof-cell:nth-child(4) {
         border-top: 1px solid var(--line);
+      }
+
+      .compact-case .proof-cell:nth-child(3) {
+        border-top: 0;
+        border-left: 1px solid var(--line);
       }
 
       .role {
@@ -1418,6 +1479,25 @@
       .current-roles,
       .cap-grid {
         grid-template-columns: 1fr;
+      }
+
+      .compact-flow,
+      .compact-case .case-proof {
+        grid-template-columns: 1fr;
+      }
+
+      .compact-flow li:not(:last-child)::after {
+        top: auto;
+        right: 22px;
+        bottom: -10px;
+        content: "↓";
+        transform: none;
+      }
+
+      .compact-case .proof-cell + .proof-cell,
+      .compact-case .proof-cell:nth-child(3) {
+        border-top: 1px solid var(--line);
+        border-left: 0;
       }
 
       .role-card {
@@ -1544,8 +1624,8 @@
       <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
-        <a href="#proof">Case study</a>
         <a href="#capabilities">Capabilities</a>
+        <a href="#proof">Case study</a>
         <a class="nav-cta" href="#contact">Say hello</a>
       </nav>
       <button class="menu" id="menuButton" type="button" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
@@ -1645,110 +1725,12 @@
       </div>
     </section>
 
-    <section class="section proof-section" id="proof" aria-labelledby="proof-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <div>
-            <span class="eyebrow">Architecture case study</span>
-            <h2 class="section-title" id="proof-title">One system, examined deeply.</h2>
-          </div>
-          <p class="section-intro">Evidence Workbench makes one part of my engineering practice inspectable: the architecture, tradeoffs, verification, and deployment path behind a privacy-constrained AI system. It is a deep case study—not the boundary of my work.</p>
-        </header>
-
-        <article class="case reveal" aria-labelledby="case-title">
-          <div class="case-top">
-            <div>
-              <div class="case-id">Open-source case study · 2026</div>
-              <h3 class="case-title" id="case-title">Evidence Workbench</h3>
-              <p class="case-lede">Offline, evidence-first search for technical PDF libraries. An engineer can ask an imprecise question and receive a scoped answer, exact page references, and inspectable tables or diagrams—without sending private documents to a cloud model.</p>
-              <div class="case-actions">
-                <a class="button button-primary" href="https://github.com/raisoninme/evidence-workbench" target="_blank" rel="noopener noreferrer">View repository</a>
-                <a class="button" href="https://github.com/raisoninme/evidence-workbench/blob/main/docs/PLATFORM_INDEPENDENT_ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Architecture notes</a>
-              </div>
-            </div>
-            <dl class="case-brief">
-              <div class="brief-row">
-                <dt class="brief-k">Problem</dt>
-                <dd class="brief-v">Technical answers were hard to locate, easy to mis-scope, and expensive to verify across large PDF collections.</dd>
-              </div>
-              <div class="brief-row">
-                <dt class="brief-k">Constraint</dt>
-                <dd class="brief-v">Confidential documents, zero-egress deployment, ambiguous terminology, and page-level traceability.</dd>
-              </div>
-              <div class="brief-row">
-                <dt class="brief-k">Decision</dt>
-                <dd class="brief-v">Treat citations, clarification, and abstention as product contracts—not a layer of polish after retrieval.</dd>
-              </div>
-              <div class="brief-row">
-                <dt class="brief-k">Stack</dt>
-                <dd class="brief-v">Python, FastAPI, PostgreSQL, Qdrant, local retrieval/reranking models, Docker Compose, and browser automation.</dd>
-              </div>
-            </dl>
-          </div>
-
-          <div class="pipeline-wrap">
-            <div class="pipeline-label">Inspectable answer path</div>
-            <ol class="pipeline" aria-label="Evidence Workbench system flow">
-              <li class="pipe-step">
-                <div class="pipe-k">Input</div>
-                <div class="pipe-v">Versioned PDF library</div>
-                <div class="pipe-d">Read-only sources and immutable document versions</div>
-              </li>
-              <li class="pipe-step">
-                <div class="pipe-k">Plan</div>
-                <div class="pipe-v">Resolve scope</div>
-                <div class="pipe-d">Intent, product candidates, units, and ambiguity</div>
-              </li>
-              <li class="pipe-step">
-                <div class="pipe-k">Retrieve</div>
-                <div class="pipe-v">Hybrid evidence paths</div>
-                <div class="pipe-d">Lexical, semantic, table, and figure retrieval</div>
-              </li>
-              <li class="pipe-step">
-                <div class="pipe-k">Validate</div>
-                <div class="pipe-v">Check the claim</div>
-                <div class="pipe-d">Product, revision, page, label, unit, and conditions</div>
-              </li>
-              <li class="pipe-step">
-                <div class="pipe-k">Output</div>
-                <div class="pipe-v">Cite, clarify, or abstain</div>
-                <div class="pipe-d">A reviewer can open the exact supporting source</div>
-              </li>
-            </ol>
-          </div>
-
-          <ul class="case-proof" aria-label="Repository evidence">
-            <li class="proof-cell">
-              <div class="proof-value">111</div>
-              <div class="proof-label">Python test functions committed with the system</div>
-              <div class="proof-note">Repository count · July 2026</div>
-            </li>
-            <li class="proof-cell">
-              <div class="proof-value">29</div>
-              <div class="proof-label">Test modules across API, retrieval, data, and deployment</div>
-              <div class="proof-note">Plus browser journey scripts</div>
-            </li>
-            <li class="proof-cell">
-              <div class="proof-value">3-way</div>
-              <div class="proof-label">Answer contract: supported, clarification needed, or insufficient evidence</div>
-              <div class="proof-note">Uncertainty is explicit</div>
-            </li>
-            <li class="proof-cell">
-              <div class="proof-value">0-egress</div>
-              <div class="proof-label">Offline-capable path with pinned, hash-verified model bundles</div>
-              <div class="proof-note">Private data stays in boundary</div>
-            </li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
     <section class="section" id="work" aria-labelledby="work-title">
       <div class="wrap">
         <header class="section-head reveal">
           <div>
-            <span class="eyebrow">Selected work</span>
-            <h2 class="section-title" id="work-title">Different systems. Equal responsibility.</h2>
+            <span class="eyebrow">Current ventures</span>
+            <h2 class="section-title" id="work-title">Two ventures. Full ownership in both.</h2>
           </div>
           <p class="section-intro">My current founder work spans AI software and connected hardware. Both demand the same depth of ownership: set direction, make architecture decisions, coordinate contributors and partners, review the work, and carry the result through delivery.</p>
         </header>
@@ -1790,21 +1772,6 @@
             </div>
           </article>
 
-          <article class="work-card wide reveal">
-            <div class="work-meta">
-              <div class="work-kicker">Enterprise delivery · Production adoption</div>
-              <h3 class="work-title">Warehouse management interface</h3>
-              <p class="work-desc">Built the frontend and business logic for a supply-chain company's warehouse management system. The client adopted the system into production—an early lesson in designing around real operational workflows instead of a classroom brief.</p>
-            </div>
-            <div class="work-bottom">
-              <ul class="tag-list" aria-label="Warehouse system technologies">
-                <li class="tag">Vue</li>
-                <li class="tag">JavaScript</li>
-                <li class="tag">Operational workflows</li>
-                <li class="tag">Client delivery</li>
-              </ul>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -1866,11 +1833,16 @@
         <div class="earlier-experience">
           <span class="eyebrow earlier-label">Earlier engineering foundation</span>
           <div class="timeline">
-          <article class="role reveal">
-            <div class="role-time">Mar 2022 — Jul 2022<span>Shanghai, China</span></div>
-            <h3 class="role-title">Embedded Software Engineer Intern<span class="role-company">ByteDance</span></h3>
-            <p class="role-copy"><strong>Built voice-input features for LetsChat</strong>, a social app for African markets with 5M+ downloads. Fixed RTOS client issues and instrumented analytics events to make product behavior measurable.</p>
-          </article>
+            <article class="role reveal">
+              <div class="role-time">Earlier client work<span>Supply chain</span></div>
+              <h3 class="role-title">Warehouse management interface<span class="role-company">Production adoption</span></h3>
+              <p class="role-copy"><strong>Built the frontend and business logic for an operational warehouse system</strong> using Vue and JavaScript. The client adopted it into production, grounding my later product work in real workflows, handoffs, and constraints.</p>
+            </article>
+            <article class="role reveal">
+              <div class="role-time">Mar 2022 — Jul 2022<span>Shanghai, China</span></div>
+              <h3 class="role-title">Embedded Software Engineer Intern<span class="role-company">ByteDance</span></h3>
+              <p class="role-copy"><strong>Built voice-input features for LetsChat</strong>, a social app for African markets with 5M+ downloads. Fixed RTOS client issues and instrumented analytics events to make product behavior measurable.</p>
+            </article>
           </div>
         </div>
       </div>
@@ -1941,6 +1913,76 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section proof-section" id="proof" aria-labelledby="proof-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div>
+            <span class="eyebrow">Technical deep dive</span>
+            <h2 class="section-title" id="proof-title">Depth, when the problem calls for it.</h2>
+          </div>
+          <p class="section-intro">The founder work above shows the breadth of what I own. Evidence Workbench goes narrower and deeper, making the architecture, constraints, verification strategy, and deployment path of one privacy-sensitive AI system publicly inspectable.</p>
+        </header>
+
+        <article class="case compact-case reveal" aria-labelledby="case-title">
+          <div class="case-top">
+            <div>
+              <div class="case-id">Open-source technical proof · 2026</div>
+              <h3 class="case-title" id="case-title">Evidence Workbench</h3>
+              <p class="case-lede">Offline, evidence-first search for technical PDF libraries. An engineer can ask an imprecise question and receive a scoped answer with exact page references and inspectable tables or diagrams—without sending private documents to a cloud model.</p>
+              <div class="case-actions">
+                <a class="button button-primary" href="https://github.com/raisoninme/evidence-workbench" target="_blank" rel="noopener noreferrer">View repository</a>
+                <a class="button" href="https://github.com/raisoninme/evidence-workbench/blob/main/docs/PLATFORM_INDEPENDENT_ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Architecture notes</a>
+              </div>
+            </div>
+            <dl class="case-brief">
+              <div class="brief-row">
+                <dt class="brief-k">Problem</dt>
+                <dd class="brief-v">Technical answers were hard to locate, easy to mis-scope, and expensive to verify across large PDF collections.</dd>
+              </div>
+              <div class="brief-row">
+                <dt class="brief-k">Constraint</dt>
+                <dd class="brief-v">Confidential documents, zero-egress deployment, ambiguous terminology, and page-level traceability.</dd>
+              </div>
+              <div class="brief-row">
+                <dt class="brief-k">Decision</dt>
+                <dd class="brief-v">Treat citations, clarification, and abstention as product contracts rather than polish added after retrieval.</dd>
+              </div>
+              <div class="brief-row">
+                <dt class="brief-k">Stack</dt>
+                <dd class="brief-v">Python, FastAPI, PostgreSQL, Qdrant, local retrieval and reranking, Docker Compose, and browser automation.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <ol class="compact-flow" aria-label="Evidence Workbench answer path">
+            <li>Versioned documents</li>
+            <li>Resolve scope</li>
+            <li>Retrieve evidence</li>
+            <li>Validate claims</li>
+            <li>Cite, clarify, or abstain</li>
+          </ol>
+
+          <ul class="case-proof" aria-label="Repository evidence">
+            <li class="proof-cell">
+              <div class="proof-value">111 / 29</div>
+              <div class="proof-label">Python test functions across API, retrieval, data, and deployment modules</div>
+              <div class="proof-note">Repository count · July 2026</div>
+            </li>
+            <li class="proof-cell">
+              <div class="proof-value">3-way</div>
+              <div class="proof-label">Supported answer, clarification needed, or insufficient evidence</div>
+              <div class="proof-note">Uncertainty is explicit</div>
+            </li>
+            <li class="proof-cell">
+              <div class="proof-value">0-egress</div>
+              <div class="proof-label">Offline-capable path with pinned, hash-verified model bundles</div>
+              <div class="proof-note">Private data stays in boundary</div>
+            </li>
+          </ul>
+        </article>
       </div>
     </section>
 
