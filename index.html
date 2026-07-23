@@ -1,632 +1,1985 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Ruicen Xiang — Engineer &amp; Founder</title>
-<meta name="description" content="Ruicen Xiang — engineer and solo founder building proactive AI products. Currently building InspireLog." />
-<meta name="author" content="Ruicen Xiang" />
-<meta name="theme-color" content="#15140f" />
-
-<!-- Open Graph -->
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Ruicen Xiang — Engineer &amp; Founder" />
-<meta property="og:description" content="Engineer and solo founder building proactive AI products. Currently building InspireLog, an AI companion that reaches out first." />
-<meta property="og:url" content="https://raisoninme.github.io" />
-<meta property="og:site_name" content="Ruicen Xiang" />
-<meta property="og:image" content="https://raisoninme.github.io/og.png" />
-
-<!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Ruicen Xiang — Engineer &amp; Founder" />
-<meta name="twitter:description" content="Engineer and solo founder building proactive AI products. Currently building InspireLog." />
-<meta name="twitter:image" content="https://raisoninme.github.io/og.png" />
-
-<!-- Favicon: RX monogram -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23db4b1e'/%3E%3Ctext x='51' y='53' font-family='monospace' font-size='42' font-weight='700' fill='%23fff' text-anchor='middle' dominant-baseline='central'%3ERX%3C/text%3E%3C/svg%3E" />
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-
-<style>
-  :root{
-    --paper:#f6f4ef;
-    --paper-2:#efece4;
-    --ink:#1a1813;
-    --ink-2:#5f5a4f;
-    --ink-3:#8b857a;
-    --line:rgba(26,24,19,.13);
-    --line-2:rgba(26,24,19,.07);
-    --accent:#db4b1e;
-    --accent-ink:#b83d14;
-    --night:#15140f;
-    --night-2:#1f1d16;
-    --night-line:rgba(246,244,239,.13);
-    --paper-on-night:#edeae0;
-    --sans:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
-    --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
-    --display:'Space Grotesk',var(--sans);
-    --maxw:1120px;
-    --pad:clamp(20px,5vw,72px);
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruicen Xiang — Software Engineer for Reliable Product Systems</title>
+  <meta name="description" content="Ruicen Xiang builds reliable, inspectable software from ambiguous requirements through production. Open to US-remote Senior Software Engineer roles; no sponsorship required.">
+  <meta name="author" content="Ruicen Xiang">
+  <meta name="theme-color" content="#0b2632">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ruicen Xiang — Reliable Product Systems">
+  <meta property="og:description" content="Product-minded software engineer turning ambiguous operational problems into systems people can inspect, trust, and run.">
+  <meta property="og:url" content="https://raisoninme.github.io/">
+  <meta property="og:site_name" content="Ruicen Xiang">
+  <meta property="og:image" content="https://raisoninme.github.io/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ruicen Xiang — Reliable Product Systems">
+  <meta name="twitter:description" content="Software engineer for high-consequence, operationally complex products.">
+  <meta name="twitter:image" content="https://raisoninme.github.io/og-card.png">
+  <link rel="canonical" href="https://raisoninme.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b2632'/%3E%3Cpath d='M24 73V27h21c12 0 20 7 20 18 0 7-4 13-10 16l15 12H57L44 62h-8v11H24Zm12-22h9c5 0 8-2 8-6s-3-7-8-7h-9v13Z' fill='%23f7fbfc'/%3E%3Ccircle cx='76' cy='27' r='8' fill='%232056d9'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Source+Sans+3:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ruicen Xiang",
+    "url": "https://raisoninme.github.io/",
+    "email": "mailto:raisoninme@gmail.com",
+    "jobTitle": "Software Engineer",
+    "homeLocation": {
+      "@type": "Place",
+      "name": "San Jose, California"
+    },
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "University of California, Los Angeles"},
+      {"@type": "CollegeOrUniversity", "name": "University of Electronic Science and Technology of China"}
+    ],
+    "sameAs": ["https://github.com/raisoninme"],
+    "knowsAbout": [
+      "Software architecture",
+      "Python",
+      "TypeScript",
+      "PostgreSQL",
+      "AI product engineering",
+      "Offline information retrieval",
+      "Cloud infrastructure"
+    ]
   }
-
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--sans);
-    font-size:17px;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    text-rendering:optimizeLegibility;
-    overflow-x:hidden;
-  }
-  a{color:inherit;text-decoration:none}
-  ::selection{background:var(--accent);color:#fff}
-
-  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
-
-  .mono{font-family:var(--mono)}
-  .eyebrow{
-    font-family:var(--mono);
-    font-size:12.5px;
-    letter-spacing:.14em;
-    text-transform:uppercase;
-    color:var(--ink-3);
-    font-weight:500;
-  }
-
-  /* ---------- NAV ---------- */
-  header.nav{
-    position:sticky;top:0;z-index:50;
-    background:color-mix(in srgb, var(--paper) 86%, transparent);
-    backdrop-filter:blur(12px);
-    -webkit-backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--line-2);
-  }
-  .nav-inner{
-    display:flex;align-items:center;justify-content:space-between;
-    height:64px;
-  }
-  .brand{display:flex;align-items:center;gap:11px;font-family:var(--display);font-weight:700;letter-spacing:-.01em}
-  .monogram{
-    width:34px;height:34px;border-radius:9px;
-    background:var(--ink);color:var(--paper);
-    display:grid;place-items:center;
-    font-family:var(--mono);font-weight:600;font-size:14px;letter-spacing:.02em;
-  }
-  .nav-links{display:flex;align-items:center;gap:4px}
-  .nav-links a{
-    font-family:var(--mono);font-size:13px;color:var(--ink-2);
-    padding:8px 11px;border-radius:8px;transition:color .18s,background .18s;
-  }
-  .nav-links a:hover{color:var(--ink);background:var(--paper-2)}
-  .nav-links a.nav-cta{
-    font-family:var(--mono);font-size:13px;font-weight:600;
-    color:#fff;background:var(--accent);
-    padding:8px 15px;border-radius:8px;margin-left:6px;
-    transition:background .18s,transform .18s,color .18s;
-  }
-  .nav-links a.nav-cta:hover{background:var(--accent-ink);color:#fff;transform:translateY(-1px)}
-  .menu-btn{
-    display:none;width:42px;height:42px;border:1px solid var(--line);
-    background:transparent;border-radius:9px;cursor:pointer;
-    align-items:center;justify-content:center;color:var(--ink);
-  }
-  .menu-btn span{display:block;width:18px;height:2px;background:currentColor;position:relative}
-  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor}
-  .menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
-
-  /* ---------- SECTION SCAFFOLD ---------- */
-  section{padding:clamp(64px,9vw,128px) 0;position:relative}
-  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:clamp(34px,5vw,58px)}
-  .sec-num{font-family:var(--mono);font-size:13px;color:var(--accent);font-weight:500}
-  .sec-title{font-family:var(--display);font-weight:600;font-size:clamp(1.45rem,3.4vw,2.1rem);letter-spacing:-.02em;line-height:1.05}
-  .rule{height:1px;background:var(--line);border:0;flex:1;align-self:center;margin-left:6px}
-
-  /* ---------- HERO ---------- */
-  .hero{padding-top:clamp(54px,8vw,96px);padding-bottom:clamp(54px,8vw,104px)}
-  .status{
-    display:inline-flex;align-items:center;gap:9px;
-    font-family:var(--mono);font-size:12.5px;color:var(--ink-2);
-    border:1px solid var(--line);border-radius:100px;
-    padding:7px 14px 7px 13px;margin-bottom:30px;background:var(--paper-2);
-  }
-  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);position:relative}
-  .dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;background:var(--accent);opacity:.32;animation:pulse 2.4s ease-out infinite}
-  @keyframes pulse{0%{transform:scale(.6);opacity:.5}80%,100%{transform:scale(2.4);opacity:0}}
-  h1.hero-title{
-    font-family:var(--display);font-weight:600;
-    font-size:clamp(2.6rem,7.4vw,5.4rem);
-    line-height:1.02;letter-spacing:-.035em;
-    max-width:16ch;text-wrap:balance;margin-bottom:26px;
-  }
-  h1 .accent{color:var(--accent)}
-  .hero-sub{font-size:clamp(1.05rem,2vw,1.35rem);color:var(--ink-2);max-width:50ch;line-height:1.5;text-wrap:pretty}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
-
-  .btn{
-    display:inline-flex;align-items:center;gap:9px;
-    font-family:var(--mono);font-size:14px;font-weight:500;
-    padding:13px 22px;border-radius:11px;cursor:pointer;
-    border:1px solid transparent;transition:transform .18s,background .18s,border-color .18s,color .18s;
-  }
-  .btn-primary{background:var(--accent);color:#fff}
-  .btn-primary:hover{background:var(--accent-ink);transform:translateY(-2px)}
-  .btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
-  .btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px)}
-  .btn svg{width:15px;height:15px}
-
-  .verb-box{display:inline-block;text-align:left;white-space:nowrap}
-  .verb{transition:opacity .26s ease}
-  .verb.swap{opacity:0}
-  .caret{display:inline-block;width:.5ch;height:.82em;margin-left:.06em;transform:translateY(.06em);background:var(--accent);animation:blink 1.05s steps(1) infinite}
-  @keyframes blink{50%{opacity:0}}
-
-  .hero-tags{
-    list-style:none;margin-top:clamp(40px,6vw,76px);
-    display:flex;flex-wrap:wrap;align-items:center;gap:9px 0;
-    font-family:var(--mono);font-size:13.5px;color:var(--ink-2);
-  }
-  .hero-tags li{display:flex;align-items:center}
-  .hero-tags li:not(:last-child)::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.55;margin:0 clamp(12px,2.4vw,20px)}
-
-  /* ---------- ABOUT ---------- */
-  .about-grid{display:grid;grid-template-columns:1fr 1.55fr;gap:clamp(28px,5vw,72px)}
-  .about-lead{font-family:var(--display);font-weight:500;font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--ink-2);line-height:1.5}
-  .about-body p{margin-bottom:20px;color:var(--ink);font-size:1.06rem;max-width:62ch}
-  .about-body p:last-child{margin-bottom:0}
-  .edu{margin-top:30px;border-top:1px solid var(--line);padding-top:24px;display:grid;gap:16px}
-  .edu-row{display:flex;justify-content:space-between;gap:18px;align-items:baseline}
-  .edu-row .deg{font-weight:500}
-  .edu-row .school{color:var(--ink-2);font-size:.96rem}
-  .edu-row .yr{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);white-space:nowrap}
-
-  /* ---------- NOW (dark feature) ---------- */
-  .now{background:var(--night);color:var(--paper-on-night);border-radius:0}
-  .now .sec-title,.now .about-lead{color:var(--paper-on-night)}
-  .now .rule{background:var(--night-line)}
-  .now-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,64px);align-items:start}
-  .now-name{font-family:var(--display);font-weight:600;font-size:clamp(2rem,4.6vw,3.1rem);letter-spacing:-.03em;line-height:1.04;margin-bottom:8px}
-  .now-name .tag{font-family:var(--mono);font-size:12px;font-weight:500;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 50%,transparent);border-radius:100px;padding:5px 12px;vertical-align:middle;margin-left:14px;letter-spacing:.04em;white-space:nowrap}
-  .now-desc{color:#c8c4b8;font-size:1.08rem;line-height:1.6;max-width:46ch;margin-top:18px}
-  .now-desc strong{color:var(--paper-on-night);font-weight:600}
-  .stack{display:grid;gap:1px;background:var(--night-line);border:1px solid var(--night-line);border-radius:14px;overflow:hidden}
-  .stack-row{background:var(--night);padding:16px 20px;display:flex;flex-direction:column;gap:4px;transition:background .2s}
-  .stack-row:hover{background:var(--night-2)}
-  .stack-row .role{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
-  .stack-row .tech{font-family:var(--display);font-weight:500;font-size:1.02rem;color:var(--paper-on-night)}
-
-  /* ---------- EXPERIENCE ---------- */
-  .xp{display:grid;gap:0}
-  .job{
-    display:grid;grid-template-columns:200px 1fr;gap:clamp(20px,4vw,56px);
-    padding:clamp(28px,4vw,40px) 0;border-top:1px solid var(--line);
-  }
-  .job:last-child{border-bottom:1px solid var(--line)}
-  .job-aside .dates{font-family:var(--mono);font-size:12.5px;color:var(--ink-2);font-weight:500}
-  .job-aside .loc{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-top:6px}
-  .job-role{font-family:var(--display);font-weight:600;font-size:clamp(1.2rem,2.2vw,1.5rem);letter-spacing:-.02em;line-height:1.15}
-  .job-co{color:var(--accent);font-weight:600}
-  a.job-co{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .18s,color .18s}
-  a.job-co:hover{text-decoration-color:currentColor;color:var(--accent-ink)}
-  .job ul{list-style:none;margin-top:16px;display:grid;gap:11px}
-  .job li{position:relative;padding-left:22px;color:var(--ink);max-width:70ch;font-size:1.02rem}
-  .job li::before{content:"";position:absolute;left:2px;top:11px;width:7px;height:7px;border:1.5px solid var(--accent);border-radius:2px;transform:rotate(45deg)}
-
-  /* ---------- PROJECTS ---------- */
-  .proj-card{
-    border:1px solid var(--line);border-radius:16px;background:var(--paper-2);
-    padding:clamp(26px,4vw,40px);max-width:760px;
-    transition:transform .2s,box-shadow .2s,border-color .2s;
-  }
-  .proj-card:hover{transform:translateY(-3px);box-shadow:0 16px 40px -24px rgba(26,24,19,.4);border-color:var(--ink)}
-  .proj-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
-  .proj-name{font-family:var(--display);font-weight:600;font-size:clamp(1.3rem,2.4vw,1.7rem);letter-spacing:-.02em}
-  .proj-yr{font-family:var(--mono);font-size:13px;color:var(--ink-3)}
-  .proj-tech{font-family:var(--mono);font-size:12.5px;color:var(--accent);margin-top:8px}
-  .proj-desc{color:var(--ink-2);margin-top:16px;max-width:60ch;line-height:1.55}
-
-  /* ---------- SKILLS ---------- */
-  .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  .skill-cell{background:var(--paper);padding:clamp(22px,3vw,30px)}
-  .skill-cell .cat{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:16px}
-  .chips{display:flex;flex-wrap:wrap;gap:8px}
-  .chip{font-family:var(--mono);font-size:13px;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 11px;background:var(--paper-2);transition:border-color .18s,color .18s}
-  .chip:hover{border-color:var(--accent);color:var(--accent-ink)}
-
-  /* ---------- COMMUNITY ---------- */
-  .comm{display:grid;grid-template-columns:200px 1fr;gap:clamp(20px,4vw,56px);align-items:start}
-  .comm-role{font-family:var(--display);font-weight:600;font-size:clamp(1.15rem,2vw,1.4rem);letter-spacing:-.02em}
-  .comm-org{color:var(--accent);font-weight:600}
-  .comm p{color:var(--ink);max-width:62ch;margin-top:12px;font-size:1.04rem}
-
-  /* ---------- CONTACT ---------- */
-  .contact{padding-bottom:clamp(40px,6vw,72px)}
-  .contact-title{font-family:var(--display);font-weight:600;font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.035em;line-height:1.02;max-width:14ch;text-wrap:balance}
-  .contact-title .accent{color:var(--accent)}
-  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-  .contact-info{margin-top:46px;display:grid;grid-template-columns:repeat(3,auto);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;width:fit-content;max-width:100%}
-  .contact-info div{background:var(--paper);padding:18px 26px}
-  .contact-info .k{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
-  .contact-info .v{font-family:var(--mono);font-size:14px}
-  .contact-info a:hover{color:var(--accent-ink)}
-
-  /* ---------- FOOTER ---------- */
-  footer{border-top:1px solid var(--line);padding:38px 0 46px}
-  .foot-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-  .foot-note{font-family:var(--mono);font-size:12.5px;color:var(--ink-2)}
-  .foot-meta{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
-
-  /* ---------- REVEAL ---------- */
-  .js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-  .js .reveal.in{opacity:1;transform:none}
-
-  /* ---------- RESPONSIVE ---------- */
-  @media (max-width:860px){
-    .about-grid,.now-grid{grid-template-columns:1fr}
-    .job,.comm{grid-template-columns:1fr;gap:14px}
-    .job-aside{display:flex;gap:18px;align-items:baseline}
-    .job-aside .loc{margin-top:0}
-    .skills-grid{grid-template-columns:1fr}
-    .contact-info{grid-template-columns:1fr;width:100%}
-  }
-  @media (max-width:680px){
-    .nav-links{
-      position:absolute;top:64px;left:0;right:0;
-      flex-direction:column;align-items:stretch;gap:2px;
-      background:var(--paper);border-bottom:1px solid var(--line);
-      padding:10px var(--pad) 18px;display:none;
+  </script>
+  <style>
+    :root {
+      --canvas: #edf2f4;
+      --paper: #f9fbfc;
+      --white: #ffffff;
+      --ink: #102832;
+      --ink-2: #425b65;
+      --muted: #6e8087;
+      --line: #c9d5da;
+      --line-dark: #9eb0b8;
+      --blue: #2056d9;
+      --blue-2: #163e9f;
+      --blue-soft: #dfe8ff;
+      --green: #0f765d;
+      --green-soft: #def2eb;
+      --amber: #a95f08;
+      --amber-soft: #ffedcf;
+      --night: #0b2632;
+      --night-2: #123744;
+      --night-line: rgba(233, 242, 246, 0.18);
+      --display: "Archivo", system-ui, sans-serif;
+      --body: "Source Sans 3", system-ui, sans-serif;
+      --mono: "IBM Plex Mono", ui-monospace, monospace;
+      --max: 1180px;
+      --pad: clamp(20px, 5vw, 72px);
+      --radius: 18px;
     }
-    .nav-links a{padding:12px 6px;font-size:15px}
-    header.nav[data-open="true"] .nav-links{display:flex}
-    .nav-cta{display:none}
-    .menu-btn{display:flex}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    .js .reveal{opacity:1;transform:none;transition:none}
-    .dot::after{animation:none}
-    .caret{animation:none}
-    *{transition-duration:.01ms!important}
-  }
-</style>
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 86px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 18px;
+      line-height: 1.56;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 4px;
+      border-radius: 6px;
+    }
+
+    ::selection {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 1000;
+      top: 12px;
+      left: 12px;
+      transform: translateY(-150%);
+      background: var(--white);
+      border: 2px solid var(--blue);
+      padding: 10px 14px;
+      font-family: var(--mono);
+      font-size: 13px;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .wrap {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      padding-inline: var(--pad);
+    }
+
+    .mono {
+      font-family: var(--mono);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      line-height: 1.3;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 18px;
+      height: 2px;
+      background: var(--blue);
+      content: "";
+    }
+
+    .section {
+      padding-block: clamp(76px, 10vw, 132px);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(220px, 0.72fr) 1.28fr;
+      gap: clamp(24px, 6vw, 84px);
+      align-items: end;
+      margin-bottom: clamp(38px, 6vw, 70px);
+    }
+
+    .section-title {
+      max-width: 14ch;
+      font-family: var(--display);
+      font-size: clamp(2rem, 4.6vw, 3.8rem);
+      font-weight: 700;
+      letter-spacing: -0.045em;
+      line-height: 0.98;
+    }
+
+    .section-intro {
+      max-width: 60ch;
+      color: var(--ink-2);
+      font-size: clamp(1.04rem, 1.7vw, 1.2rem);
+    }
+
+    /* Navigation */
+    .site-nav {
+      position: sticky;
+      z-index: 100;
+      top: 0;
+      border-bottom: 1px solid rgba(158, 176, 184, 0.6);
+      background: color-mix(in srgb, var(--canvas) 88%, transparent);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav-inner {
+      display: flex;
+      min-height: 68px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 36px;
+      height: 36px;
+      place-items: center;
+      border-radius: 10px;
+      background: var(--night);
+      color: var(--white);
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: -0.08em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-links a {
+      padding: 9px 11px;
+      border-radius: 8px;
+      color: var(--ink-2);
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 500;
+      transition: background 160ms ease, color 160ms ease;
+    }
+
+    .nav-links a:hover {
+      background: var(--white);
+      color: var(--ink);
+    }
+
+    .nav-links .nav-cta {
+      margin-left: 7px;
+      padding-inline: 16px;
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .nav-links .nav-cta:hover {
+      background: var(--blue-2);
+      color: #fff;
+    }
+
+    .menu {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line-dark);
+      border-radius: 10px;
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .menu-lines,
+    .menu-lines::before,
+    .menu-lines::after {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: currentColor;
+      content: "";
+    }
+
+    .menu-lines {
+      position: relative;
+      margin: auto;
+    }
+
+    .menu-lines::before,
+    .menu-lines::after {
+      position: absolute;
+      left: 0;
+    }
+
+    .menu-lines::before {
+      top: -6px;
+    }
+
+    .menu-lines::after {
+      top: 6px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: clip;
+      padding-block: clamp(64px, 9vw, 118px) clamp(58px, 8vw, 96px);
+    }
+
+    .hero::before {
+      position: absolute;
+      z-index: -1;
+      top: 0;
+      right: -10vw;
+      width: min(55vw, 720px);
+      height: 100%;
+      background:
+        linear-gradient(rgba(32, 86, 217, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(32, 86, 217, 0.08) 1px, transparent 1px);
+      background-size: 40px 40px;
+      content: "";
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 38%);
+      mask-image: linear-gradient(90deg, transparent, #000 38%);
+    }
+
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 28px;
+      padding: 8px 13px;
+      border: 1px solid #acd2c4;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: #095942;
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .availability-dot {
+      position: relative;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    .availability-dot::after {
+      position: absolute;
+      inset: -4px;
+      border: 1px solid var(--green);
+      border-radius: 50%;
+      content: "";
+      animation: breathe 2.4s ease-out infinite;
+    }
+
+    @keyframes breathe {
+      from {
+        transform: scale(0.65);
+        opacity: 0.7;
+      }
+      75%,
+      to {
+        transform: scale(1.8);
+        opacity: 0;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.14fr) minmax(300px, 0.86fr);
+      gap: clamp(42px, 7vw, 92px);
+      align-items: center;
+    }
+
+    .hero-title {
+      max-width: 12.8ch;
+      font-family: var(--display);
+      font-size: clamp(3.1rem, 7.7vw, 6.9rem);
+      font-weight: 800;
+      letter-spacing: -0.068em;
+      line-height: 0.88;
+    }
+
+    .hero-title .blue {
+      color: var(--blue);
+    }
+
+    .hero-copy {
+      max-width: 57ch;
+      margin-top: 30px;
+      color: var(--ink-2);
+      font-size: clamp(1.12rem, 2vw, 1.37rem);
+      line-height: 1.48;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 49px;
+      padding: 12px 19px;
+      border: 1px solid var(--line-dark);
+      border-radius: 10px;
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+    }
+
+    .button svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      border-color: var(--ink);
+      background: var(--white);
+    }
+
+    .button-primary {
+      border-color: var(--blue);
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .button-primary:hover {
+      border-color: var(--blue-2);
+      background: var(--blue-2);
+    }
+
+    .trace {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--night);
+      border-radius: 22px;
+      background: var(--night);
+      box-shadow: 0 28px 60px -42px rgba(11, 38, 50, 0.75);
+      color: #eaf2f4;
+    }
+
+    .trace-head,
+    .trace-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--night-line);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .trace-head span:last-child {
+      color: #79a3ff;
+    }
+
+    .trace-body {
+      position: relative;
+      padding: 13px 20px 15px;
+    }
+
+    .trace-body::before {
+      position: absolute;
+      top: 32px;
+      bottom: 34px;
+      left: 33px;
+      width: 1px;
+      background: linear-gradient(#79a3ff, #58c4a6);
+      content: "";
+    }
+
+    .trace-step {
+      position: relative;
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 13px;
+      padding-block: 13px;
+    }
+
+    .trace-node {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      width: 26px;
+      height: 26px;
+      place-items: center;
+      border: 1px solid #557a89;
+      border-radius: 50%;
+      background: var(--night);
+      color: #a8c0ca;
+      font-family: var(--mono);
+      font-size: 10px;
+    }
+
+    .trace-step:last-child .trace-node {
+      border-color: #58c4a6;
+      background: #124d43;
+      color: #dff8f1;
+      box-shadow: 0 0 0 6px rgba(88, 196, 166, 0.1);
+    }
+
+    .trace-label {
+      color: #fff;
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .trace-detail {
+      margin-top: 4px;
+      color: #a8bdc5;
+      font-size: 14px;
+      line-height: 1.35;
+    }
+
+    .trace-foot {
+      border-top: 1px solid var(--night-line);
+      border-bottom: 0;
+      color: #b8cbd2;
+      flex-wrap: wrap;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    .trace-foot strong {
+      color: #8fe1ca;
+      font-weight: 500;
+    }
+
+    .signal-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      list-style: none;
+      margin-top: clamp(54px, 8vw, 94px);
+      border-block: 1px solid var(--line-dark);
+    }
+
+    .signal {
+      padding: 21px 20px 22px 0;
+    }
+
+    .signal + .signal {
+      padding-left: 20px;
+      border-left: 1px solid var(--line);
+    }
+
+    .signal-k {
+      color: var(--blue);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .signal-v {
+      margin-top: 5px;
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.32;
+    }
+
+    /* Featured case */
+    .proof-section {
+      background: var(--paper);
+    }
+
+    .case {
+      overflow: hidden;
+      border: 1px solid var(--line-dark);
+      border-radius: 22px;
+      background: var(--white);
+      box-shadow: 0 24px 64px -54px rgba(11, 38, 50, 0.75);
+    }
+
+    .case-top {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: clamp(34px, 6vw, 78px);
+      padding: clamp(28px, 5.5vw, 64px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .case-id {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 21px;
+      color: var(--green);
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .case-id::before {
+      width: 9px;
+      height: 9px;
+      border-radius: 2px;
+      background: var(--green);
+      content: "";
+      transform: rotate(45deg);
+    }
+
+    .case-title {
+      max-width: 11ch;
+      font-family: var(--display);
+      font-size: clamp(2.3rem, 5vw, 4.7rem);
+      font-weight: 800;
+      letter-spacing: -0.06em;
+      line-height: 0.95;
+    }
+
+    .case-lede {
+      max-width: 50ch;
+      margin-top: 24px;
+      color: var(--ink-2);
+      font-size: 1.12rem;
+    }
+
+    .case-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .case-brief {
+      display: grid;
+      align-content: start;
+      border-top: 3px solid var(--blue);
+    }
+
+    .brief-row {
+      display: grid;
+      grid-template-columns: 115px 1fr;
+      gap: 20px;
+      padding-block: 17px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brief-k {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .brief-v {
+      color: var(--ink);
+      font-size: 15.5px;
+      line-height: 1.42;
+    }
+
+    .pipeline-wrap {
+      padding: clamp(28px, 5vw, 56px);
+      background: #f1f6f8;
+    }
+
+    .pipeline-label {
+      margin-bottom: 21px;
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .pipeline {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      list-style: none;
+    }
+
+    .pipe-step {
+      position: relative;
+      min-height: 138px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--white);
+    }
+
+    .pipe-step:not(:last-child)::after {
+      position: absolute;
+      z-index: 2;
+      top: 50%;
+      right: -18px;
+      width: 24px;
+      height: 1px;
+      background: var(--blue);
+      content: "";
+    }
+
+    .pipe-k {
+      color: var(--blue);
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .pipe-v {
+      margin-top: 17px;
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .pipe-d {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.32;
+    }
+
+    .case-proof {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .proof-cell {
+      min-height: 150px;
+      padding: 25px;
+      background: var(--white);
+    }
+
+    .proof-cell + .proof-cell {
+      border-left: 1px solid var(--line);
+    }
+
+    .proof-value {
+      color: var(--blue);
+      font-family: var(--display);
+      font-size: clamp(1.65rem, 3vw, 2.4rem);
+      font-weight: 800;
+      letter-spacing: -0.045em;
+      line-height: 1;
+    }
+
+    .proof-label {
+      max-width: 19ch;
+      margin-top: 12px;
+      color: var(--ink-2);
+      font-size: 14px;
+      line-height: 1.35;
+    }
+
+    .proof-note {
+      margin-top: 13px;
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 10px;
+      line-height: 1.35;
+    }
+
+    /* Work */
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 18px;
+    }
+
+    .work-card {
+      position: relative;
+      display: flex;
+      min-height: 360px;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      padding: clamp(25px, 4vw, 38px);
+      border: 1px solid var(--line-dark);
+      border-radius: var(--radius);
+      background: var(--paper);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 52px -40px rgba(11, 38, 50, 0.75);
+    }
+
+    .work-card.featured {
+      grid-column: span 7;
+      background: var(--night);
+      color: #eef6f8;
+    }
+
+    .work-card.secondary {
+      grid-column: span 5;
+    }
+
+    .work-card.wide {
+      grid-column: span 12;
+      min-height: 260px;
+    }
+
+    .work-card::after {
+      position: absolute;
+      right: -70px;
+      bottom: -90px;
+      width: 220px;
+      height: 220px;
+      border: 1px solid rgba(32, 86, 217, 0.25);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .work-card.featured::after {
+      border-color: rgba(121, 163, 255, 0.28);
+      box-shadow:
+        0 0 0 34px rgba(121, 163, 255, 0.04),
+        0 0 0 68px rgba(121, 163, 255, 0.03);
+    }
+
+    .work-meta {
+      position: relative;
+      z-index: 1;
+    }
+
+    .work-kicker {
+      color: var(--blue);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .featured .work-kicker {
+      color: #88aaff;
+    }
+
+    .work-title {
+      max-width: 15ch;
+      margin-top: 17px;
+      font-family: var(--display);
+      font-size: clamp(1.65rem, 3.4vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.045em;
+      line-height: 1;
+    }
+
+    .work-desc {
+      max-width: 55ch;
+      margin-top: 19px;
+      color: var(--ink-2);
+      font-size: 1rem;
+    }
+
+    .featured .work-desc {
+      color: #b8cbd2;
+    }
+
+    .work-bottom {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      list-style: none;
+    }
+
+    .tag {
+      padding: 6px 9px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      color: var(--ink-2);
+      font-family: var(--mono);
+      font-size: 10.5px;
+    }
+
+    .featured .tag {
+      border-color: var(--night-line);
+      color: #bdd0d7;
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--blue);
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .featured .text-link {
+      color: #9ab5ff;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Experience */
+    .experience-section {
+      background: var(--paper);
+    }
+
+    .timeline {
+      border-top: 1px solid var(--line-dark);
+    }
+
+    .role {
+      display: grid;
+      grid-template-columns: 180px minmax(250px, 0.75fr) 1.25fr;
+      gap: clamp(20px, 4vw, 54px);
+      padding-block: clamp(29px, 4.5vw, 48px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .role-time {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .role-time span {
+      display: block;
+      margin-top: 5px;
+      color: var(--ink-2);
+    }
+
+    .role-title {
+      font-family: var(--display);
+      font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+    }
+
+    .role-company {
+      display: block;
+      margin-top: 7px;
+      color: var(--blue);
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+
+    a.role-company:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .role-copy {
+      color: var(--ink-2);
+    }
+
+    .role-copy strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Capabilities */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      overflow: hidden;
+      border: 1px solid var(--line-dark);
+      border-radius: var(--radius);
+      background: var(--line);
+    }
+
+    .cap {
+      min-height: 265px;
+      padding: clamp(24px, 3vw, 34px);
+      background: var(--paper);
+    }
+
+    .cap-icon {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border: 1px solid #aebeea;
+      border-radius: 10px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .cap-title {
+      margin-top: 27px;
+      font-family: var(--display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .cap-copy {
+      margin-top: 11px;
+      color: var(--ink-2);
+      font-size: 15px;
+      line-height: 1.48;
+    }
+
+    .toolbox {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: clamp(30px, 7vw, 92px);
+      margin-top: clamp(50px, 7vw, 82px);
+      padding-top: clamp(42px, 6vw, 68px);
+      border-top: 1px solid var(--line-dark);
+    }
+
+    .toolbox h3 {
+      max-width: 12ch;
+      font-family: var(--display);
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1.02;
+    }
+
+    .tool-groups {
+      display: grid;
+      gap: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .tool-row {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      gap: 22px;
+      padding-block: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tool-k {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .tool-v {
+      color: var(--ink-2);
+      font-size: 15px;
+    }
+
+    /* About / education */
+    .about {
+      background: var(--night);
+      color: #eff6f8;
+    }
+
+    .about .eyebrow {
+      color: #8eabb6;
+    }
+
+    .about .section-intro {
+      color: #afc3ca;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.14fr 0.86fr;
+      gap: clamp(36px, 7vw, 92px);
+    }
+
+    .about-copy {
+      color: #c3d3d8;
+      font-size: clamp(1.05rem, 1.7vw, 1.2rem);
+    }
+
+    .about-copy p + p {
+      margin-top: 18px;
+    }
+
+    .about-copy strong {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .edu-list {
+      list-style: none;
+      border-top: 1px solid var(--night-line);
+    }
+
+    .edu-row {
+      padding-block: 19px;
+      border-bottom: 1px solid var(--night-line);
+    }
+
+    .edu-degree {
+      font-family: var(--display);
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .edu-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 7px;
+      color: #91aab3;
+      font-family: var(--mono);
+      font-size: 11px;
+    }
+
+    /* Contact */
+    .contact {
+      padding-block: clamp(78px, 11vw, 150px);
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(38px, 7vw, 90px);
+      align-items: end;
+    }
+
+    .contact-title {
+      max-width: 11ch;
+      font-family: var(--display);
+      font-size: clamp(2.8rem, 7vw, 6rem);
+      font-weight: 800;
+      letter-spacing: -0.065em;
+      line-height: 0.91;
+    }
+
+    .contact-copy {
+      color: #dbe5ff;
+      font-size: 1.08rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+
+    .contact .button {
+      border-color: rgba(255, 255, 255, 0.45);
+      color: #fff;
+    }
+
+    .contact .button:hover {
+      border-color: #fff;
+      background: #fff;
+      color: var(--blue);
+    }
+
+    .contact .button-primary {
+      border-color: var(--night);
+      background: var(--night);
+    }
+
+    .contact .button-primary:hover {
+      border-color: #fff;
+      background: #fff;
+      color: var(--blue);
+    }
+
+    footer {
+      padding-block: 30px 38px;
+      background: var(--night);
+      color: #91aab3;
+      font-family: var(--mono);
+      font-size: 11px;
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .foot a {
+      color: #dce9ed;
+    }
+
+    .foot a:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Reveal */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition:
+        opacity 620ms cubic-bezier(0.2, 0.7, 0.2, 1),
+        transform 620ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    .js .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .case-top,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-title {
+        max-width: 12ch;
+      }
+
+      .trace {
+        max-width: 660px;
+      }
+
+      .pipeline {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .pipe-step:last-child {
+        grid-column: span 2;
+      }
+
+      .pipe-step:not(:last-child)::after {
+        display: none;
+      }
+
+      .case-proof {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .proof-cell:nth-child(3) {
+        border-left: 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .proof-cell:nth-child(4) {
+        border-top: 1px solid var(--line);
+      }
+
+      .role {
+        grid-template-columns: 150px 1fr;
+      }
+
+      .role-copy {
+        grid-column: 2;
+      }
+
+      .cap-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cap {
+        min-height: auto;
+      }
+    }
+
+    @media (max-width: 760px) {
+      body {
+        font-size: 17px;
+      }
+
+      .section-head,
+      .toolbox {
+        grid-template-columns: 1fr;
+      }
+
+      .section-title {
+        max-width: 16ch;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 68px;
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        flex-direction: column;
+        padding: 10px var(--pad) 18px;
+        border-bottom: 1px solid var(--line-dark);
+        background: var(--canvas);
+      }
+
+      .nav-links a {
+        padding: 12px 8px;
+        font-size: 14px;
+      }
+
+      .nav-links .nav-cta {
+        margin: 4px 0 0;
+        text-align: center;
+      }
+
+      .site-nav[data-open="true"] .nav-links {
+        display: flex;
+      }
+
+      .menu {
+        display: block;
+      }
+
+      .signal-strip,
+      .case-proof {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .signal:nth-child(3) {
+        padding-left: 0;
+        border-top: 1px solid var(--line);
+        border-left: 0;
+      }
+
+      .signal:nth-child(4) {
+        border-top: 1px solid var(--line);
+      }
+
+      .work-card.featured,
+      .work-card.secondary,
+      .work-card.wide {
+        grid-column: span 12;
+      }
+
+      .role {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .role-copy {
+        grid-column: 1;
+        margin-top: 4px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .hero {
+        padding-top: 46px;
+      }
+
+      .hero-title {
+        font-size: clamp(2.45rem, 12vw, 3.3rem);
+      }
+
+      .availability {
+        align-items: flex-start;
+        border-radius: 12px;
+        line-height: 1.35;
+      }
+
+      .availability-dot {
+        flex: 0 0 auto;
+        margin-top: 4px;
+      }
+
+      .hero-actions,
+      .contact-actions {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .signal-strip,
+      .pipeline,
+      .case-proof {
+        grid-template-columns: 1fr;
+      }
+
+      .signal {
+        padding: 16px 0;
+      }
+
+      .signal + .signal,
+      .signal:nth-child(3) {
+        padding-left: 0;
+        border-top: 1px solid var(--line);
+        border-left: 0;
+      }
+
+      .pipe-step:last-child {
+        grid-column: auto;
+      }
+
+      .proof-cell + .proof-cell,
+      .proof-cell:nth-child(3) {
+        border-top: 1px solid var(--line);
+        border-left: 0;
+      }
+
+      .brief-row,
+      .tool-row {
+        grid-template-columns: 1fr;
+        gap: 7px;
+      }
+
+      .work-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .edu-meta,
+      .foot {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .js .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="nav" id="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#top" aria-label="Ruicen Xiang — home">
-      <span class="monogram" aria-hidden="true">RX</span>
-      <span>Ruicen Xiang</span>
-    </a>
-    <nav class="nav-links" id="navlinks" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#now">Now</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#community">Community</a>
-      <a class="nav-cta" href="#contact">Contact</a>
-    </nav>
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
-  </div>
-</header>
-
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero" aria-label="Intro">
-    <div class="wrap">
-      <span class="status reveal"><span class="dot" aria-hidden="true"></span> Currently building InspireLog — TestFlight beta</span>
-      <h1 class="hero-title reveal">I <span class="verb-box"><span class="verb accent" id="verb">build</span><span class="caret" aria-hidden="true"></span></span> <span class="accent">proactive AI</span> products — solo, end to end.</h1>
-      <p class="hero-sub reveal">Engineer and founder in San Jose, CA. Currently building InspireLog, an AI companion that reaches out first.</p>
-      <div class="hero-actions reveal">
-        <a class="btn btn-primary" href="#experience">View work
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-ghost" href="mailto:raisoninme@gmail.com">Email me</a>
-        <a class="btn btn-ghost" href="https://github.com/raisoninme" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
-          GitHub
-        </a>
-      </div>
-      <ul class="hero-tags reveal" aria-label="Quick facts">
-        <li>San Jose, CA</li>
-        <li>Solo founder, InspireLog</li>
-        <li>Ex-ByteDance · UCLA</li>
-        <li>Cat rescuer off-hours</li>
-      </ul>
+  <header class="site-nav" id="siteNav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Ruicen Xiang, home">
+        <span class="brand-mark" aria-hidden="true">RX</span>
+        <span>Ruicen Xiang</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#proof">Featured proof</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#capabilities">Capabilities</a>
+        <a class="nav-cta" href="#contact">Discuss a role</a>
+      </nav>
+      <button class="menu" id="menuButton" type="button" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
+        <span class="menu-lines" aria-hidden="true"></span>
+      </button>
     </div>
-  </section>
+  </header>
 
-  <!-- ABOUT -->
-  <section id="about" aria-labelledby="about-t">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">01</span>
-        <h2 class="sec-title" id="about-t">About</h2>
-        <hr class="rule" />
-      </div>
-      <div class="about-grid">
-        <p class="about-lead reveal">A software engineer turned founder — happiest owning the whole thing, from scope to ship.</p>
-        <div class="about-body">
-          <p class="reveal">I'm a software engineer turned founder. I studied Software Engineering at UESTC and earned an M.S. in Electrical &amp; Computer Engineering at UCLA. I started out deep in embedded systems and hardware, co-founded a smart-pet-device startup, and — as the AI wave hit — shifted to building AI software products on my own, from backend infrastructure to shipped iOS apps.</p>
-          <p class="reveal">I like owning the whole thing: scoping it, building it, shipping it, and talking honestly about what I'd do differently.</p>
-          <div class="edu reveal">
-            <div class="edu-row">
-              <div><div class="deg">M.S., Electrical &amp; Computer Engineering</div><div class="school">UCLA</div></div>
-              <div class="yr">2023–2024</div>
-            </div>
-            <div class="edu-row">
-              <div><div class="deg">B.Eng., Software Engineering</div><div class="school">UESTC</div></div>
-              <div class="yr">2019–2023</div>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="availability reveal">
+          <span class="availability-dot" aria-hidden="true"></span>
+          Open to US-remote Senior Software Engineer roles · No sponsorship required
+        </div>
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-title reveal" id="hero-title">Reliable software for work with <span class="blue">real consequences.</span></h1>
+            <p class="hero-copy reveal">I turn ambiguous operational problems into systems people can inspect, trust, and run. Product-minded software engineer and founder, targeting healthcare, financial services, insurance, retail, logistics, and other non-tech industries.</p>
+            <div class="hero-actions reveal">
+              <a class="button button-primary" href="#proof">
+                See proof of work
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M3 10h14M11.5 4.5 17 10l-5.5 5.5"/>
+                </svg>
+              </a>
+              <a class="button" href="https://github.com/raisoninme" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10 .8a9.4 9.4 0 0 0-3 18.3c.5.1.7-.2.7-.5v-1.8c-2.7.6-3.3-1.2-3.3-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.8.8.1-.6.4-1.1.6-1.3-2.2-.2-4.5-1.1-4.5-4.7 0-1 .4-1.9 1-2.6-.1-.3-.5-1.3.1-2.6 0 0 .8-.3 2.6 1a9 9 0 0 1 4.8 0c1.8-1.3 2.6-1 2.6-1 .6 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.6 0 3.6-2.3 4.5-4.5 4.7.4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A9.4 9.4 0 0 0 10 .8Z" clip-rule="evenodd"/>
+                </svg>
+              </a>
+              <a class="button" href="mailto:raisoninme@gmail.com">Email me</a>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- NOW -->
-  <section id="now" class="now" aria-labelledby="now-t">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">02</span>
-        <h2 class="sec-title" id="now-t">Now — what I'm building</h2>
-        <hr class="rule" />
-      </div>
-      <div class="now-grid">
-        <div>
-          <div class="now-name reveal">InspireLog<span class="tag">TestFlight beta</span></div>
-          <p class="now-desc reveal">A <strong>proactive AI companion</strong> iOS app. One-person company — I own product, engineering, and infrastructure end to end. The idea: an AI that <strong>initiates conversation</strong> instead of waiting to be prompted.</p>
+          <aside class="trace reveal" aria-label="My engineering operating model">
+            <div class="trace-head">
+              <span>Engineering trace</span>
+              <span>Owner: RX</span>
+            </div>
+            <div class="trace-body">
+              <div class="trace-step">
+                <span class="trace-node">01</span>
+                <div>
+                  <div class="trace-label">Frame the real constraint</div>
+                  <div class="trace-detail">User, risk, outcome, and operating boundary</div>
+                </div>
+              </div>
+              <div class="trace-step">
+                <span class="trace-node">02</span>
+                <div>
+                  <div class="trace-label">Design for evidence</div>
+                  <div class="trace-detail">Contracts, data boundaries, and failure modes</div>
+                </div>
+              </div>
+              <div class="trace-step">
+                <span class="trace-node">03</span>
+                <div>
+                  <div class="trace-label">Ship the vertical slice</div>
+                  <div class="trace-detail">Interface, service, storage, and deployment</div>
+                </div>
+              </div>
+              <div class="trace-step">
+                <span class="trace-node">04</span>
+                <div>
+                  <div class="trace-label">Verify, operate, improve</div>
+                  <div class="trace-detail">Tests, observability, runbooks, and feedback</div>
+                </div>
+              </div>
+            </div>
+            <div class="trace-foot">
+              <span>Current state</span>
+              <strong>Ready for the next system</strong>
+            </div>
+          </aside>
         </div>
-        <div class="stack reveal" aria-label="What I own">
-          <div class="stack-row"><span class="role">Product</span><span class="tech">Concept, design &amp; iOS app</span></div>
-          <div class="stack-row"><span class="role">Engineering</span><span class="tech">Full-stack, app to backend</span></div>
-          <div class="stack-row"><span class="role">Infrastructure</span><span class="tech">Serverless cloud backend</span></div>
-          <div class="stack-row"><span class="role">Stage</span><span class="tech">Live in TestFlight beta</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience" aria-labelledby="exp-t">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">03</span>
-        <h2 class="sec-title" id="exp-t">Experience</h2>
-        <hr class="rule" />
+        <ul class="signal-strip reveal" aria-label="Engineering strengths">
+          <li class="signal">
+            <div class="signal-k">Ownership</div>
+            <div class="signal-v">Product to production</div>
+          </li>
+          <li class="signal">
+            <div class="signal-k">Reliability</div>
+            <div class="signal-v">Tests, evaluation, operations</div>
+          </li>
+          <li class="signal">
+            <div class="signal-k">Systems</div>
+            <div class="signal-v">Interfaces through infrastructure</div>
+          </li>
+          <li class="signal">
+            <div class="signal-k">Communication</div>
+            <div class="signal-v">Decisions, tradeoffs, handoffs</div>
+          </li>
+        </ul>
       </div>
-      <div class="xp">
+    </section>
 
-        <article class="job reveal">
-          <div class="job-aside">
-            <div class="dates">Mar 2026 — Present</div>
-            <div class="loc">San Jose, CA</div>
-          </div>
+    <section class="section proof-section" id="proof" aria-labelledby="proof-title">
+      <div class="wrap">
+        <header class="section-head reveal">
           <div>
-            <h3 class="job-role">Founder &amp; Sole Developer · <a class="job-co" href="https://inspirelog.io" target="_blank" rel="noopener">InspireLog Inc.</a></h3>
-            <ul>
-              <li>Solo-built and shipped a proactive AI companion iOS app to TestFlight, owning product, full-stack engineering, and infrastructure end to end.</li>
-              <li>Designed and built a serverless backend with LLM-powered real-time conversation — an AI that reaches out first instead of waiting to be prompted.</li>
-              <li>Built the supporting platform from scratch: authentication, voice (text-to-speech), push notifications, and internal cost &amp; usage monitoring.</li>
-              <li>Set up automated testing and observability, and shipped the product landing page.</li>
-            </ul>
+            <span class="eyebrow">Featured proof</span>
+            <h2 class="section-title" id="proof-title">Trust is a system property.</h2>
           </div>
+          <p class="section-intro">Evidence Workbench is the clearest example of how I work: begin with a consequential user problem, make uncertainty explicit, and build the product, architecture, verification, and deployment path as one coherent system.</p>
+        </header>
+
+        <article class="case reveal" aria-labelledby="case-title">
+          <div class="case-top">
+            <div>
+              <div class="case-id">Open-source case study · 2026</div>
+              <h3 class="case-title" id="case-title">Evidence Workbench</h3>
+              <p class="case-lede">Offline, evidence-first search for technical PDF libraries. An engineer can ask an imprecise question and receive a scoped answer, exact page references, and inspectable tables or diagrams—without sending private documents to a cloud model.</p>
+              <div class="case-actions">
+                <a class="button button-primary" href="https://github.com/raisoninme/evidence-workbench" target="_blank" rel="noopener noreferrer">View repository</a>
+                <a class="button" href="https://github.com/raisoninme/evidence-workbench/blob/main/docs/PLATFORM_INDEPENDENT_ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Architecture notes</a>
+              </div>
+            </div>
+            <dl class="case-brief">
+              <div class="brief-row">
+                <dt class="brief-k">Problem</dt>
+                <dd class="brief-v">Technical answers were hard to locate, easy to mis-scope, and expensive to verify across large PDF collections.</dd>
+              </div>
+              <div class="brief-row">
+                <dt class="brief-k">Constraint</dt>
+                <dd class="brief-v">Confidential documents, zero-egress deployment, ambiguous terminology, and page-level traceability.</dd>
+              </div>
+              <div class="brief-row">
+                <dt class="brief-k">Decision</dt>
+                <dd class="brief-v">Treat citations, clarification, and abstention as product contracts—not a layer of polish after retrieval.</dd>
+              </div>
+              <div class="brief-row">
+                <dt class="brief-k">Stack</dt>
+                <dd class="brief-v">Python, FastAPI, PostgreSQL, Qdrant, local retrieval/reranking models, Docker Compose, and browser automation.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="pipeline-wrap">
+            <div class="pipeline-label">Inspectable answer path</div>
+            <ol class="pipeline" aria-label="Evidence Workbench system flow">
+              <li class="pipe-step">
+                <div class="pipe-k">Input</div>
+                <div class="pipe-v">Versioned PDF library</div>
+                <div class="pipe-d">Read-only sources and immutable document versions</div>
+              </li>
+              <li class="pipe-step">
+                <div class="pipe-k">Plan</div>
+                <div class="pipe-v">Resolve scope</div>
+                <div class="pipe-d">Intent, product candidates, units, and ambiguity</div>
+              </li>
+              <li class="pipe-step">
+                <div class="pipe-k">Retrieve</div>
+                <div class="pipe-v">Hybrid evidence paths</div>
+                <div class="pipe-d">Lexical, semantic, table, and figure retrieval</div>
+              </li>
+              <li class="pipe-step">
+                <div class="pipe-k">Validate</div>
+                <div class="pipe-v">Check the claim</div>
+                <div class="pipe-d">Product, revision, page, label, unit, and conditions</div>
+              </li>
+              <li class="pipe-step">
+                <div class="pipe-k">Output</div>
+                <div class="pipe-v">Cite, clarify, or abstain</div>
+                <div class="pipe-d">A reviewer can open the exact supporting source</div>
+              </li>
+            </ol>
+          </div>
+
+          <ul class="case-proof" aria-label="Repository evidence">
+            <li class="proof-cell">
+              <div class="proof-value">111</div>
+              <div class="proof-label">Python test functions committed with the system</div>
+              <div class="proof-note">Repository count · July 2026</div>
+            </li>
+            <li class="proof-cell">
+              <div class="proof-value">29</div>
+              <div class="proof-label">Test modules across API, retrieval, data, and deployment</div>
+              <div class="proof-note">Plus browser journey scripts</div>
+            </li>
+            <li class="proof-cell">
+              <div class="proof-value">3-way</div>
+              <div class="proof-label">Answer contract: supported, clarification needed, or insufficient evidence</div>
+              <div class="proof-note">Uncertainty is explicit</div>
+            </li>
+            <li class="proof-cell">
+              <div class="proof-value">0-egress</div>
+              <div class="proof-label">Offline-capable path with pinned, hash-verified model bundles</div>
+              <div class="proof-note">Private data stays in boundary</div>
+            </li>
+          </ul>
         </article>
+      </div>
+    </section>
 
-        <article class="job reveal">
-          <div class="job-aside">
-            <div class="dates">Jan 2025 — Present</div>
-            <div class="loc">San Francisco, CA</div>
-          </div>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head reveal">
           <div>
-            <h3 class="job-role">Co-founder · <a class="job-co" href="https://aiwanpet.com" target="_blank" rel="noopener">AIWAN Living (formerly Meowly)</a></h3>
-            <ul>
-              <li>Co-founded a 2-person smart-pet-hardware startup; admitted to the Founders Inc accelerator in San Francisco.</li>
-              <li>Led embedded and product development from concept through prototyping; drove a pivot from a smart wet-food feeder to an AI smart pet door based on market feedback.</li>
-              <li>Wore every hat — hardware, firmware, product, and go-to-market — in a tiny, resource-constrained team.</li>
-            </ul>
+            <span class="eyebrow">Selected work</span>
+            <h2 class="section-title" id="work-title">Different surfaces. Same ownership.</h2>
           </div>
-        </article>
+          <p class="section-intro">My strongest work spans software, infrastructure, and hardware. The common thread is taking responsibility for the whole outcome rather than stopping at a component boundary.</p>
+        </header>
 
-        <article class="job reveal">
-          <div class="job-aside">
-            <div class="dates">Mar 2022 — Jul 2022</div>
-            <div class="loc">Shanghai, China</div>
-          </div>
+        <div class="work-grid">
+          <article class="work-card featured reveal">
+            <div class="work-meta">
+              <div class="work-kicker">Founder-led product · TestFlight beta</div>
+              <h3 class="work-title">InspireLog</h3>
+              <p class="work-desc">A proactive AI companion that initiates conversation. I own the product, iOS experience, serverless backend, authentication, voice, push notifications, cost controls, tests, and observability end to end.</p>
+            </div>
+            <div class="work-bottom">
+              <ul class="tag-list" aria-label="InspireLog technologies and responsibilities">
+                <li class="tag">iOS product</li>
+                <li class="tag">Serverless backend</li>
+                <li class="tag">APNs</li>
+                <li class="tag">LLM systems</li>
+                <li class="tag">Observability</li>
+              </ul>
+              <a class="text-link" href="https://inspirelog.io" target="_blank" rel="noopener noreferrer">Visit product ↗</a>
+            </div>
+          </article>
+
+          <article class="work-card secondary reveal">
+            <div class="work-meta">
+              <div class="work-kicker">Co-founder · Founders Inc</div>
+              <h3 class="work-title">AIWAN Living</h3>
+              <p class="work-desc">Smart pet hardware developed in a two-person team. I led embedded and product prototyping, then helped redirect the product from a wet-food feeder to an AI smart pet door when market evidence changed the thesis.</p>
+            </div>
+            <div class="work-bottom">
+              <ul class="tag-list" aria-label="AIWAN Living technologies and responsibilities">
+                <li class="tag">Embedded C/C++</li>
+                <li class="tag">Firmware</li>
+                <li class="tag">Prototyping</li>
+                <li class="tag">Product discovery</li>
+              </ul>
+              <a class="text-link" href="https://aiwanpet.com" target="_blank" rel="noopener noreferrer">Visit company ↗</a>
+            </div>
+          </article>
+
+          <article class="work-card wide reveal">
+            <div class="work-meta">
+              <div class="work-kicker">Enterprise delivery · Production adoption</div>
+              <h3 class="work-title">Warehouse management interface</h3>
+              <p class="work-desc">Built the frontend and business logic for a supply-chain company's warehouse management system. The client adopted the system into production—an early lesson in designing around real operational workflows instead of a classroom brief.</p>
+            </div>
+            <div class="work-bottom">
+              <ul class="tag-list" aria-label="Warehouse system technologies">
+                <li class="tag">Vue</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">Operational workflows</li>
+                <li class="tag">Client delivery</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <header class="section-head reveal">
           <div>
-            <h3 class="job-role">Embedded Software Engineer Intern · <span class="job-co">ByteDance</span></h3>
-            <ul>
-              <li>Built voice-input features for LetsChat, ByteDance's WhatsApp-style social app for African markets that reached 5M+ downloads.</li>
-              <li>Fixed bugs and instrumented analytics event tracking across the RTOS-based embedded client.</li>
-            </ul>
+            <span class="eyebrow">Experience</span>
+            <h2 class="section-title" id="experience-title">Built by doing the whole job.</h2>
           </div>
-        </article>
+          <p class="section-intro">Founder roles gave me compressed exposure to product decisions, engineering tradeoffs, infrastructure, customers, and delivery. Earlier embedded work taught me to respect constraints where software meets the physical world.</p>
+        </header>
 
-      </div>
-    </div>
-  </section>
+        <div class="timeline">
+          <article class="role reveal">
+            <div class="role-time">Mar 2026 — Present<span>San Jose, CA</span></div>
+            <h3 class="role-title">Founder &amp; Sole Developer<a class="role-company" href="https://inspirelog.io" target="_blank" rel="noopener noreferrer">InspireLog Inc. ↗</a></h3>
+            <p class="role-copy"><strong>Shipped a proactive AI companion to TestFlight</strong> and built the supporting platform from scratch: real-time conversation, authentication, text-to-speech, push notifications, cost and usage monitoring, automated testing, and observability.</p>
+          </article>
 
-  <!-- PROJECTS -->
-  <section id="projects" aria-labelledby="proj-t">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">04</span>
-        <h2 class="sec-title" id="proj-t">Projects</h2>
-        <hr class="rule" />
+          <article class="role reveal">
+            <div class="role-time">Jan 2025 — Present<span>San Francisco, CA</span></div>
+            <h3 class="role-title">Co-founder<a class="role-company" href="https://aiwanpet.com" target="_blank" rel="noopener noreferrer">AIWAN Living ↗</a></h3>
+            <p class="role-copy"><strong>Led embedded and product development from concept through prototyping</strong> in a two-person smart-pet startup. Earned admission to Founders Inc and used market feedback to drive a material product pivot.</p>
+          </article>
+
+          <article class="role reveal">
+            <div class="role-time">Mar 2022 — Jul 2022<span>Shanghai, China</span></div>
+            <h3 class="role-title">Embedded Software Engineer Intern<span class="role-company">ByteDance</span></h3>
+            <p class="role-copy"><strong>Built voice-input features for LetsChat</strong>, a social app for African markets with 5M+ downloads. Fixed RTOS client issues and instrumented analytics events to make product behavior measurable.</p>
+          </article>
+        </div>
       </div>
-      <article class="proj-card reveal">
-        <div class="proj-top">
+    </section>
+
+    <section class="section" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="wrap">
+        <header class="section-head reveal">
           <div>
-            <div class="proj-name">Enterprise Information System</div>
-            <div class="proj-tech">Vue · JavaScript</div>
+            <span class="eyebrow">Capabilities</span>
+            <h2 class="section-title" id="capabilities-title">Useful beyond a stack.</h2>
           </div>
-          <div class="proj-yr">2021</div>
+          <p class="section-intro">Tools change. The durable value is choosing a sound boundary, shipping a coherent slice, making behavior observable, and leaving the system easier for the next engineer to understand.</p>
+        </header>
+
+        <div class="cap-grid reveal">
+          <article class="cap">
+            <div class="cap-icon" aria-hidden="true">01</div>
+            <h3 class="cap-title">System and product ownership</h3>
+            <p class="cap-copy">Translate a messy need into an explicit scope, architecture, delivery plan, and working product. Comfortable crossing interface, API, data, and deployment boundaries.</p>
+          </article>
+          <article class="cap">
+            <div class="cap-icon" aria-hidden="true">02</div>
+            <h3 class="cap-title">Reliability by design</h3>
+            <p class="cap-copy">Define test seams, failure behavior, evaluation gates, monitoring, and runbooks with the feature—not after the first production surprise.</p>
+          </article>
+          <article class="cap">
+            <div class="cap-icon" aria-hidden="true">03</div>
+            <h3 class="cap-title">AI with boundaries</h3>
+            <p class="cap-copy">Build AI products that expose evidence, respect privacy constraints, measure retrieval quality, and know when to clarify or decline instead of bluffing.</p>
+          </article>
         </div>
-        <p class="proj-desc">Built the front end of a warehouse management system for a supply-chain company in China, owning the UI and front-end business logic. The system was adopted into production use by the client company.</p>
-      </article>
+
+        <div class="toolbox reveal">
+          <div>
+            <span class="eyebrow">Working toolbox</span>
+            <h3>Technologies I can reason with, not just list.</h3>
+          </div>
+          <div class="tool-groups">
+            <div class="tool-row">
+              <div class="tool-k">Languages</div>
+              <div class="tool-v">Python · TypeScript / JavaScript · SQL · C / C++</div>
+            </div>
+            <div class="tool-row">
+              <div class="tool-k">Product systems</div>
+              <div class="tool-v">FastAPI · Node.js / Express · Hono · REST APIs · React · Vue</div>
+            </div>
+            <div class="tool-row">
+              <div class="tool-k">Data &amp; retrieval</div>
+              <div class="tool-v">PostgreSQL · Neon · Qdrant · hybrid retrieval · local reranking</div>
+            </div>
+            <div class="tool-row">
+              <div class="tool-k">Cloud &amp; delivery</div>
+              <div class="tool-v">Cloudflare Workers · Docker Compose · CI/CD · APNs · Git</div>
+            </div>
+            <div class="tool-row">
+              <div class="tool-k">Quality</div>
+              <div class="tool-v">Pytest · Vitest · Playwright · evaluation harnesses · observability</div>
+            </div>
+            <div class="tool-row">
+              <div class="tool-k">AI product work</div>
+              <div class="tool-v">LLM integration · agent workflows · conversation design · privacy-aware deployment</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div>
+            <span class="eyebrow">Background</span>
+            <h2 class="section-title" id="about-title">Software, hardware, and the people operating both.</h2>
+          </div>
+          <p class="section-intro">I started close to the machine in embedded systems, moved through product and hardware, and now build full-stack AI software. That path made me unusually attentive to interfaces, failure modes, and what users actually have to do next.</p>
+        </header>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>I earned an M.S. in Electrical &amp; Computer Engineering from <strong>UCLA</strong> after studying Software Engineering at <strong>UESTC</strong>. I am based in San Jose and work comfortably across product, engineering, and infrastructure.</p>
+            <p>I am looking for a US-remote team where senior scope means sound judgment, clear communication, and ownership of systems that matter to the business. <strong>I am authorized to work in the United States and do not require sponsorship.</strong></p>
+            <p>Outside work, I support stray-cat rescue and rehoming with Animal World Foundation.</p>
+          </div>
+          <ul class="edu-list reveal" aria-label="Education">
+            <li class="edu-row">
+              <div class="edu-degree">M.S., Electrical &amp; Computer Engineering</div>
+              <div class="edu-meta"><span>UCLA</span><span>2023—2024</span></div>
+            </li>
+            <li class="edu-row">
+              <div class="edu-degree">B.Eng., Software Engineering</div>
+              <div class="edu-meta"><span>UESTC</span><span>2019—2023</span></div>
+            </li>
+            <li class="edu-row">
+              <div class="edu-degree">Volunteer, animal rescue &amp; rehoming</div>
+              <div class="edu-meta"><span>Animal World Foundation</span><span>2026—Present</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <h2 class="contact-title reveal" id="contact-title">Bring me the hard-to-define problem.</h2>
+        <div class="reveal">
+          <p class="contact-copy">I am open to full-time, US-remote Senior Software Engineer opportunities where product ownership, reliability, and clear technical judgment matter.</p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:raisoninme@gmail.com">
+              Email Ruicen
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M3 10h14M11.5 4.5 17 10l-5.5 5.5"/>
+              </svg>
+            </a>
+            <a class="button" href="https://github.com/raisoninme" target="_blank" rel="noopener noreferrer">Review GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© 2026 Ruicen Xiang · San Jose, California</span>
+      <span><a href="mailto:raisoninme@gmail.com">raisoninme@gmail.com</a> · <a href="https://github.com/raisoninme" target="_blank" rel="noopener noreferrer">github.com/raisoninme</a></span>
     </div>
-  </section>
+  </footer>
 
-  <!-- SKILLS -->
-  <section id="skills" aria-labelledby="skills-t">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">05</span>
-        <h2 class="sec-title" id="skills-t">Skills</h2>
-        <hr class="rule" />
-      </div>
-      <div class="skills-grid reveal">
-        <div class="skill-cell">
-          <div class="cat">Languages</div>
-          <div class="chips">
-            <span class="chip">C / C++</span><span class="chip">Python</span><span class="chip">TypeScript / JavaScript</span><span class="chip">SQL</span>
-          </div>
-        </div>
-        <div class="skill-cell">
-          <div class="cat">AI / LLM</div>
-          <div class="chips">
-            <span class="chip">Anthropic Claude SDK</span><span class="chip">Gemini</span><span class="chip">Prompt engineering</span><span class="chip">Agent &amp; conversation design</span>
-          </div>
-        </div>
-        <div class="skill-cell">
-          <div class="cat">Web &amp; Backend</div>
-          <div class="chips">
-            <span class="chip">Vue</span><span class="chip">React</span><span class="chip">Hono</span><span class="chip">Node.js / Express</span><span class="chip">Tailwind CSS</span><span class="chip">REST APIs</span>
-          </div>
-        </div>
-        <div class="skill-cell">
-          <div class="cat">Infrastructure &amp; Tools</div>
-          <div class="chips">
-            <span class="chip">Cloudflare Workers</span><span class="chip">Neon Postgres</span><span class="chip">Wrangler</span><span class="chip">Vitest</span><span class="chip">Git</span><span class="chip">APNs</span><span class="chip">RTOS / embedded (MCU)</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <script>
+    (function () {
+      var nav = document.getElementById("siteNav");
+      var button = document.getElementById("menuButton");
+      var links = document.getElementById("navLinks");
 
-  <!-- COMMUNITY -->
-  <section id="community" aria-labelledby="comm-t">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">06</span>
-        <h2 class="sec-title" id="comm-t">Community</h2>
-        <hr class="rule" />
-      </div>
-      <div class="comm reveal">
-        <div class="job-aside">
-          <div class="dates">Apr 2026 — Present</div>
-          <div class="loc">Los Angeles</div>
-        </div>
-        <div>
-          <h3 class="comm-role">Volunteer · <span class="comm-org">Animal World Foundation</span></h3>
-          <p>Support a stray-cat rescuer with day-to-day rescue, care, and rehoming. Earlier: volunteer canvassing and community outreach in China.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      function closeMenu() {
+        nav.removeAttribute("data-open");
+        button.setAttribute("aria-expanded", "false");
+      }
 
-  <!-- CONTACT -->
-  <section id="contact" class="contact" aria-labelledby="contact-t">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="sec-num">07</span>
-        <h2 class="sec-title" id="contact-t">Contact</h2>
-        <hr class="rule" />
-      </div>
-      <h2 class="contact-title reveal">Let's build <span class="accent">something.</span></h2>
-      <div class="contact-actions reveal">
-        <a class="btn btn-primary" href="mailto:raisoninme@gmail.com">Email me
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-ghost" href="https://github.com/raisoninme" target="_blank" rel="noopener">GitHub</a>
-      </div>
-      <div class="contact-info reveal">
-        <div><div class="k">Email</div><div class="v"><a href="mailto:raisoninme@gmail.com">raisoninme@gmail.com</a></div></div>
-        <div><div class="k">GitHub</div><div class="v"><a href="https://github.com/raisoninme" target="_blank" rel="noopener">github.com/raisoninme</a></div></div>
-        <div><div class="k">Location</div><div class="v">San Jose, CA</div></div>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap foot-inner">
-    <div class="foot-note">Solo founder. Ships things, then talks honestly about what I'd do differently.</div>
-    <div class="foot-meta">© 2026 Ruicen Xiang · UCLA M.S. ECE · UESTC B.Eng.</div>
-  </div>
-</footer>
-
-<script>
-  // Rotating verb in the headline
-  (function(){
-    var el = document.getElementById('verb');
-    if(!el) return;
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if(reduce) return;
-    var words = ['build','ship','break','refine'];
-    // Size the box to the widest word so it never reflows and leaves no extra gap.
-    var box = el.parentNode;
-    var orig = el.textContent, max = 0;
-    words.forEach(function(w){ el.textContent = w; if(el.offsetWidth > max) max = el.offsetWidth; });
-    el.textContent = orig;
-    box.style.minWidth = Math.ceil(max) + 'px';
-    var i = 0;
-    setInterval(function(){
-      el.classList.add('swap');
-      setTimeout(function(){
-        i = (i + 1) % words.length;
-        el.textContent = words[i];
-        el.classList.remove('swap');
-      }, 260);
-    }, 2100);
-  })();
-
-  document.documentElement.classList.add('js');
-
-  // Mobile menu
-  (function(){
-    var nav = document.getElementById('nav');
-    var btn = document.getElementById('menuBtn');
-    var links = document.getElementById('navlinks');
-    function close(){ nav.removeAttribute('data-open'); btn.setAttribute('aria-expanded','false'); }
-    btn.addEventListener('click', function(){
-      var open = nav.getAttribute('data-open') === 'true';
-      if(open){ close(); } else { nav.setAttribute('data-open','true'); btn.setAttribute('aria-expanded','true'); }
-    });
-    links.addEventListener('click', function(e){ if(e.target.tagName === 'A') close(); });
-  })();
-
-  // Reveal on scroll (never permanently hide content)
-  (function(){
-    var els = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-    function showAll(){ els.forEach(function(el){ el.classList.add('in'); }); }
-
-    if(!('IntersectionObserver' in window)){ showAll(); return; }
-
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      button.addEventListener("click", function () {
+        var isOpen = nav.getAttribute("data-open") === "true";
+        if (isOpen) {
+          closeMenu();
+        } else {
+          nav.setAttribute("data-open", "true");
+          button.setAttribute("aria-expanded", "true");
+        }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
 
-    els.forEach(function(el, i){
-      el.style.transitionDelay = (Math.min(i % 5, 4) * 55) + 'ms';
-      // Anything already on screen reveals immediately, no waiting on IO.
-      if(el.getBoundingClientRect().top < window.innerHeight){ el.classList.add('in'); }
-      else { io.observe(el); }
-    });
+      links.addEventListener("click", function (event) {
+        if (event.target.tagName === "A") closeMenu();
+      });
 
-    // Failsafe: if IO is delayed/blocked, guarantee everything is visible.
-    window.addEventListener('load', function(){ setTimeout(showAll, 1400); });
-  })();
-</script>
+      window.addEventListener("resize", function () {
+        if (window.innerWidth > 760) closeMenu();
+      });
+    }());
 
+    (function () {
+      var items = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+      var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function showAll() {
+        items.forEach(function (item) {
+          item.classList.add("in");
+        });
+      }
+
+      if (reduceMotion || !("IntersectionObserver" in window)) {
+        showAll();
+        return;
+      }
+
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { rootMargin: "0px 0px -7% 0px", threshold: 0.06 });
+
+      items.forEach(function (item) {
+        if (item.getBoundingClientRect().top < window.innerHeight * 1.05) {
+          item.classList.add("in");
+        } else {
+          observer.observe(item);
+        }
+      });
+
+      window.addEventListener("load", function () {
+        window.setTimeout(showAll, 1600);
+      });
+    }());
+  </script>
 </body>
 </html>

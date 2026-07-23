@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Ruicen Xiang — Reliable Product Systems</title>
+  <desc id="desc">Portfolio social card with an engineering trace from constraints to verified operation.</desc>
+  <rect width="1200" height="630" fill="#edf2f4"/>
+  <g opacity=".48" stroke="#b8c8cf" stroke-width="1">
+    <path d="M760 0v630M800 0v630M840 0v630M880 0v630M920 0v630M960 0v630M1000 0v630M1040 0v630M1080 0v630M1120 0v630M1160 0v630"/>
+    <path d="M720 30h480M720 70h480M720 110h480M720 150h480M720 190h480M720 230h480M720 270h480M720 310h480M720 350h480M720 390h480M720 430h480M720 470h480M720 510h480M720 550h480M720 590h480"/>
+  </g>
+  <rect x="64" y="54" width="46" height="46" rx="12" fill="#0b2632"/>
+  <text x="87" y="83" text-anchor="middle" fill="#fff" font-family="Courier New, monospace" font-size="13" font-weight="700">RX</text>
+  <text x="126" y="84" fill="#102832" font-family="Arial, sans-serif" font-size="22" font-weight="700">Ruicen Xiang</text>
+
+  <text x="64" y="178" fill="#2056d9" font-family="Courier New, monospace" font-size="15" font-weight="700" letter-spacing="2">SOFTWARE ENGINEER</text>
+  <text x="64" y="250" fill="#102832" font-family="Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-3">Reliable software</text>
+  <text x="64" y="320" fill="#102832" font-family="Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-3">for work with</text>
+  <text x="64" y="390" fill="#2056d9" font-family="Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-3">real consequences.</text>
+  <text x="64" y="457" fill="#425b65" font-family="Arial, sans-serif" font-size="24">Product ownership · reliability · inspectable AI systems</text>
+  <rect x="64" y="504" width="532" height="54" rx="27" fill="#def2eb" stroke="#9fcfbe"/>
+  <circle cx="91" cy="531" r="7" fill="#0f765d"/>
+  <text x="112" y="539" fill="#095942" font-family="Courier New, monospace" font-size="16" font-weight="700">US REMOTE · NO SPONSORSHIP REQUIRED</text>
+
+  <rect x="742" y="87" width="390" height="468" rx="24" fill="#0b2632"/>
+  <text x="778" y="128" fill="#8faab5" font-family="Courier New, monospace" font-size="13" letter-spacing="2">ENGINEERING TRACE</text>
+  <text x="1060" y="128" text-anchor="end" fill="#79a3ff" font-family="Courier New, monospace" font-size="13">RX</text>
+  <path d="M794 183v277" stroke="#58c4a6" stroke-width="2"/>
+
+  <g font-family="Arial, sans-serif">
+    <circle cx="794" cy="190" r="15" fill="#0b2632" stroke="#79a3ff" stroke-width="2"/>
+    <text x="794" y="195" text-anchor="middle" fill="#b7c8cf" font-family="Courier New, monospace" font-size="10">01</text>
+    <text x="828" y="187" fill="#fff" font-size="19" font-weight="700">Frame the constraint</text>
+    <text x="828" y="212" fill="#9bb3bc" font-size="14">User · risk · operating boundary</text>
+
+    <circle cx="794" cy="278" r="15" fill="#0b2632" stroke="#79a3ff" stroke-width="2"/>
+    <text x="794" y="283" text-anchor="middle" fill="#b7c8cf" font-family="Courier New, monospace" font-size="10">02</text>
+    <text x="828" y="275" fill="#fff" font-size="19" font-weight="700">Design for evidence</text>
+    <text x="828" y="300" fill="#9bb3bc" font-size="14">Contracts · boundaries · failure modes</text>
+
+    <circle cx="794" cy="366" r="15" fill="#0b2632" stroke="#79a3ff" stroke-width="2"/>
+    <text x="794" y="371" text-anchor="middle" fill="#b7c8cf" font-family="Courier New, monospace" font-size="10">03</text>
+    <text x="828" y="363" fill="#fff" font-size="19" font-weight="700">Ship the vertical slice</text>
+    <text x="828" y="388" fill="#9bb3bc" font-size="14">Interface · service · data · deploy</text>
+
+    <circle cx="794" cy="454" r="15" fill="#124d43" stroke="#58c4a6" stroke-width="2"/>
+    <text x="794" y="459" text-anchor="middle" fill="#dff8f1" font-family="Courier New, monospace" font-size="10">04</text>
+    <text x="828" y="451" fill="#fff" font-size="19" font-weight="700">Verify and operate</text>
+    <text x="828" y="476" fill="#9bb3bc" font-size="14">Tests · telemetry · runbooks · feedback</text>
+  </g>
+  <path d="M778 516h318" stroke="#36535e"/>
+  <text x="778" y="540" fill="#8fe1ca" font-family="Courier New, monospace" font-size="13">READY FOR THE NEXT SYSTEM</text>
+</svg>
